@@ -174,12 +174,5 @@
       <pubDate>Mon, 03 Aug 2026 02:00:00 +0000</pubDate>
       <description>今天，我们正式发布了 Qwen 3.8-Max，这是目前 Qwen 家族中最强大的模型。这也标志着 Qwen-Max 级别的模型将首次开源权重——权重将于下周开源，敬请期待。 Qwen 3.8-Max 基于 Qwen 3.5 的架构基础构建，参数规模扩展至 2.4 万亿，在编程、办公、科研以及长周期任务等方面实现了全面提升。它不仅能应对更具挑战性的问题，还能更可靠地端到端完成复杂任务，输出值得信赖的成果。</description>
     </item>
-    <item>
-      <title>[DeepSeek] DeepSeek-V4-Flash 更新</title>
-      <link>https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4-flash-更新</link>
-      <guid isPermaLink="false">urn:ai-rss:DeepSeek:e36b26ba593bb3bb2445</guid>
-      <pubDate>Fri, 31 Jul 2026 12:00:00 +0000</pubDate>
-      <description>DeepSeek-V4-Flash 正式版 API 上线公测，API 调用方式不变，模型名设置为 deepseek-v4-flash 即可使用最新版本。</description>
-    </item>
   </channel>
 </rss>
