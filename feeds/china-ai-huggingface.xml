@@ -111,19 +111,5 @@
       <pubDate>Wed, 21 Oct 2026 02:17:37 +0000</pubDate>
       <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
     </item>
-    <item>
-      <title>[HF MiniMaxAI] MiniMaxAI/MiniMax-M3.1-Flash</title>
-      <link>https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash</link>
-      <guid isPermaLink="false">urn:ai-rss:HF MiniMaxAI:2eb678169a42e5138185</guid>
-      <pubDate>Sat, 17 Oct 2026 06:37:50 +0000</pubDate>
-      <description>MiniMaxAI 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
-    </item>
-    <item>
-      <title>[HF deepseek-ai] deepseek-ai/DeepSeek-V4.1-Flash-1017</title>
-      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017</link>
-      <guid isPermaLink="false">urn:ai-rss:HF deepseek-ai:cac24968e5aa0d5bf28d</guid>
-      <pubDate>Sat, 17 Oct 2026 02:40:38 +0000</pubDate>
-      <description>deepseek-ai 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
-    </item>
   </channel>
 </rss>

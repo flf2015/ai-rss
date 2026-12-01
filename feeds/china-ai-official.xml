@@ -167,12 +167,5 @@
       <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
       <description>Today, we are introducing MiniMax Music 3.0, our next-generation music generation model. Given a creative concept and optional lyrics, the model composes, arranges, performs, and produces a complete s</description>
     </item>
-    <item>
-      <title>[Qwen] Qwen3.8-Max：编程与办公，全面跃升</title>
-      <link>https://qwen.ai/blog?id=qwen3.8</link>
-      <guid isPermaLink="false">urn:ai-rss:Qwen:29578a85932db50f83bd</guid>
-      <pubDate>Mon, 03 Aug 2026 02:00:00 +0000</pubDate>
-      <description>今天，我们正式发布了 Qwen 3.8-Max，这是目前 Qwen 家族中最强大的模型。这也标志着 Qwen-Max 级别的模型将首次开源权重——权重将于下周开源，敬请期待。 Qwen 3.8-Max 基于 Qwen 3.5 的架构基础构建，参数规模扩展至 2.4 万亿，在编程、办公、科研以及长周期任务等方面实现了全面提升。它不仅能应对更具挑战性的问题，还能更可靠地端到端完成复杂任务，输出值得信赖的成果。</description>
-    </item>
   </channel>
 </rss>
