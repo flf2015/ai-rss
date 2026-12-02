@@ -5,7 +5,21 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>Qwen、Kimi、MiniMax、智谱、DeepSeek、腾讯 HY 的官方发布与重要变更</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[智谱] GLM-5.4 模型 API 上线</title>
+      <link>https://docs.bigmodel.cn/cn/update/new-releases#2026-12-02</link>
+      <guid isPermaLink="false">urn:ai-rss:智谱:71a77cb3eccc007a5272</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>2026-12-02 GLM-5.4 模型 API 上线 💬 GLM-5.4 支持 OpenAI Chat Completion / Response 与 Anthropic Message 协议接入 原生支持图像、视频、文件多模态输入，1M 上下文，最大输出 128K 标准API 端点默认开启保留式思考（ thinking.clear_thinking 默认 false ），其余协议与 GLM-5.3 保持一致</description>
+    </item>
+    <item>
+      <title>[腾讯 HY] 新增支持 Hy3D 3.6、Hy3D Polygen Mesh 3.0、Hy3D Polygen Image 3.0 模型</title>
+      <link>https://cloud.tencent.com/document/product/1823/130675</link>
+      <guid isPermaLink="false">urn:ai-rss:腾讯 HY:6724bdefe7c6439f285e</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>新增支持模型：新增支持 Hy3D 3.6、Hy3D Polygen Mesh 3.0、Hy3D Polygen Image 3.0 模型</description>
+    </item>
     <item>
       <title>[智谱] GLM-5.4 新一代旗舰模型上线</title>
       <link>https://docs.bigmodel.cn/cn/update/new-releases#2026-11-23</link>

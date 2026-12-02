@@ -5,7 +5,14 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>腾讯云 TokenHub 新增支持的国产模型</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[TokenHub] 新增支持 Hy3D 3.6、Hy3D Polygen Mesh 3.0、Hy3D Polygen Image 3.0 模型</title>
+      <link>https://cloud.tencent.com/document/product/1823/130675</link>
+      <guid isPermaLink="false">urn:ai-rss:TokenHub:6724bdefe7c6439f285e</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>新增支持模型：新增支持 Hy3D 3.6、Hy3D Polygen Mesh 3.0、Hy3D Polygen Image 3.0 模型</description>
+    </item>
     <item>
       <title>[TokenHub] 新增支持 Hy4 flash 模型。</title>
       <link>https://cloud.tencent.com/document/product/1823/130675</link>
