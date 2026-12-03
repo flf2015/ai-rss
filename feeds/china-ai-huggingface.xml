@@ -5,7 +5,63 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>七个官方组织新建的模型仓库；仅按 createdAt 收录</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 27 Nov 2026 05:46:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 06:13:31 +0000</lastBuildDate>
+    <item>
+      <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin</title>
+      <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin</link>
+      <guid isPermaLink="false">urn:ai-rss:HF tencent:f1b9b04743f05a0aecc7</guid>
+      <pubDate>Fri, 27 Nov 2026 06:13:31 +0000</pubDate>
+      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
+    <item>
+      <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1</title>
+      <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1</link>
+      <guid isPermaLink="false">urn:ai-rss:HF tencent:c77a3e10b6558abd14db</guid>
+      <pubDate>Fri, 27 Nov 2026 06:13:23 +0000</pubDate>
+      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
+    <item>
+      <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0-m-hy05</title>
+      <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05</link>
+      <guid isPermaLink="false">urn:ai-rss:HF tencent:45e64b15f6a0f019f6fc</guid>
+      <pubDate>Fri, 27 Nov 2026 06:13:06 +0000</pubDate>
+      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
+    <item>
+      <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0-s-hy05</title>
+      <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-hy05</link>
+      <guid isPermaLink="false">urn:ai-rss:HF tencent:b7dbc94769d6264391a9</guid>
+      <pubDate>Fri, 27 Nov 2026 06:12:57 +0000</pubDate>
+      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
+    <item>
+      <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0-nano-hy05</title>
+      <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-hy05</link>
+      <guid isPermaLink="false">urn:ai-rss:HF tencent:a0b0b38bbb4964efab52</guid>
+      <pubDate>Fri, 27 Nov 2026 06:12:48 +0000</pubDate>
+      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
+    <item>
+      <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0-m-umt5</title>
+      <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-umt5</link>
+      <guid isPermaLink="false">urn:ai-rss:HF tencent:89d9e4be840401fa3d6d</guid>
+      <pubDate>Fri, 27 Nov 2026 06:12:41 +0000</pubDate>
+      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
+    <item>
+      <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0-s-umt5</title>
+      <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-umt5</link>
+      <guid isPermaLink="false">urn:ai-rss:HF tencent:f9358abc6edde55963e7</guid>
+      <pubDate>Fri, 27 Nov 2026 06:12:32 +0000</pubDate>
+      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
+    <item>
+      <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0-nano-umt5</title>
+      <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5</link>
+      <guid isPermaLink="false">urn:ai-rss:HF tencent:84f8aca1c1805661a502</guid>
+      <pubDate>Fri, 27 Nov 2026 06:12:23 +0000</pubDate>
+      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
     <item>
       <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0</title>
       <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0</link>
