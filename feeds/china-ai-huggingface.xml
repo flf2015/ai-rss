@@ -5,7 +5,14 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>七个官方组织新建的模型仓库；仅按 createdAt 收录</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 27 Nov 2026 06:13:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:45:46 +0000</lastBuildDate>
+    <item>
+      <title>[HF Qwen] Qwen/Qwen4-35B-A3B</title>
+      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Qwen:479aad624a0c93775df3</guid>
+      <pubDate>Thu, 03 Dec 2026 02:45:46 +0000</pubDate>
+      <description>Qwen 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
     <item>
       <title>[HF tencent] tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin</title>
       <link>https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin</link>
