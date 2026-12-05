@@ -140,6 +140,13 @@
       <description>Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the nex</description>
     </item>
     <item>
+      <title>[HF Papers] Copanion: Towards a Trustworthy Autonomous Research Agent</title>
+      <link>https://huggingface.co/papers/2612.04936</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:4991b76762c4c277626a</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-</description>
+    </item>
+    <item>
       <title>[HF Papers] Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω</title>
       <link>https://huggingface.co/papers/2612.03699</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:4b69538835f3c8914656</guid>
@@ -264,6 +271,20 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:88f937e1ec11d6951dbb</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Multimodal large language models (MLLMs) predominantly rely on CLIP-style vision encoders trained with image-text contrastive learning, leading to a limitation when MLLMs are deployed in the physical world. Recent works attempt to enhance the spatial capability of CLIP-style vision encoders. However, by incorporating both semantic and spatial information into the same patch tokens, these methods ultimately end up sacrificing one capability in exchange for the other. Taking inspiration from biolo</description>
+    </item>
+    <item>
+      <title>[HF Papers] IPE: Inverse Physics Engine for Video</title>
+      <link>https://huggingface.co/papers/2612.06280</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:892e571d76d0abd4edf7</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-c</description>
+    </item>
+    <item>
+      <title>[HF Papers] Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal</title>
+      <link>https://huggingface.co/papers/2610.10703</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:8fe2b92b28bedc4a0724</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation. We int</description>
     </item>
     <item>
       <title>[HF Papers] Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</title>
@@ -418,6 +439,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:d174449d63b289e24624</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant</description>
+    </item>
+    <item>
+      <title>[HF Papers] ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments</title>
+      <link>https://huggingface.co/papers/2612.02599</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:d1d7cdd443b4f12a6737</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution is an agentic harness (i.e. a controller) that runs an LLM agent in a build-audit-fix loop, using a</description>
     </item>
     <item>
       <title>[HF Papers] GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games</title>
@@ -677,34 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:3fff1a3902509beed971</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <description>Feed-forward 3D reconstruction models have made remarkable progress in recovering camera poses and dense geometry from unposed images. However, achieving fine-grained geometric consistency across views remains challenging because multi-view interactions predominantly operate on patch-level representations. We find that simply enlarging the same images by bicubic interpolation reduces depth errors near geometric boundaries, suggesting that patch-level attention underuses pixel-level cues already</description>
-    </item>
-    <item>
-      <title>[HF Papers] PROPS: Can Visual Generators Keep the Current Look of a Prop?</title>
-      <link>https://huggingface.co/papers/2611.29665</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:427ecf1c2907aab925cd</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Many generation tasks draw the next image from a visual history, such as storyboards, illustrated stories and multi-turn editing. A new request often states what happens next without restating how earlier objects look. Instead of recovering an object's current look from the history, generators often redraw it from the request alone or bring back an outdated look, and the error can carry into later steps. We call this failure prop drift. Existing evaluations rarely isolate it, because similarity</description>
-    </item>
-    <item>
-      <title>[HF Papers] Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds</title>
-      <link>https://huggingface.co/papers/2611.35460</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:48784445cf2e5d6f36f3</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions. Reasoning and execution are interdependent during interaction, while a shared outcome signal makes it difficult to distinguish errors in intent from failures in execution. To address this problem, we construct Game408, a dataset for game reasoning that provides fine-grained supervision across 54 games, 408 checkpoints, and over 24K human re</description>
-    </item>
-    <item>
-      <title>[HF Papers] AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs</title>
-      <link>https://huggingface.co/papers/2612.03065</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:4a2730d66b0fb80168b2</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using this method, we construct AscendInfraBench: 24 tasks on Ascend NPUs across Pre-Training, Reinforcement Learning (RL) Training, and Serving, spanning 4 engineering scopes---Implementation Optimization, Joint Optimization, Model A</description>
-    </item>
-    <item>
-      <title>[HF Papers] VideoBanana: Agentic Multi-Turn Conversational Video Editing</title>
-      <link>https://huggingface.co/papers/2611.35928</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:4c2e4e19d08ff32b8677</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Video editing is often multi-turn and conversational. Within one session, a user gives instruction after instruction, and each result should reflect all of them so far. Each instruction depends on the conversation history, so it can revise or undo an earlier edit. Instruction-guided video editors, however, are built for a single request on the source video, and existing video editing benchmarks score each request on its own. We therefore introduce ChatVE-Bench, a benchmark of multi-turn, convers</description>
     </item>
   </channel>
 </rss>
