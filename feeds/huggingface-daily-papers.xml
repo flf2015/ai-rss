@@ -5,7 +5,196 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>Hugging Face Daily Papers 每日收录的研究论文</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[HF Papers] StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation</title>
+      <link>https://huggingface.co/papers/2612.11333</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:019552c324f8a8f702a9</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this discrepancy to two major gaps. First, the temporal scope required by a streaming query frequently misaligns with the global context assumed in offline settings; we define this as Intent Mismatch. Second, offline-trained models inherent</description>
+    </item>
+    <item>
+      <title>[HF Papers] WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On</title>
+      <link>https://huggingface.co/papers/2612.13700</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:0cae2201c1dc137ea041</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content.</description>
+    </item>
+    <item>
+      <title>[HF Papers] ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</title>
+      <link>https://huggingface.co/papers/2612.09708</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:172c585087a75336cf58</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows.</description>
+    </item>
+    <item>
+      <title>[HF Papers] Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion</title>
+      <link>https://huggingface.co/papers/2612.05042</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:17e087098e3055a67465</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Modern creative workflows are inherently layered: editors expect to isolate, replace, insert, or remove a single object while leaving the rest of the scene untouched. Yet generative models treat every edit as a flat, single-layer regeneration, and prior mask-conditioned removal or inpainting models recover only an object's directly visible pixels: they strand cast shadows and reflections in the background, and still drift content beyond the masked region. This leads to problems in production wor</description>
+    </item>
+    <item>
+      <title>[HF Papers] ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement</title>
+      <link>https://huggingface.co/papers/2612.01887</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:25dab2673fe0e96c5981</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>To adapt pretrained vision-language-action (VLA) policies to new environments, self-improvement methods train on rollouts collected by the policies themselves. Successful rollouts tend to come from cases the policy can already handle, leaving little direct supervision for challenging cases where it repeatedly fails. Some methods address these failures by directly correcting action trajectories, often requiring expert intervention or repeated queries to external models. To reduce the cost of poli</description>
+    </item>
+    <item>
+      <title>[HF Papers] First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost</title>
+      <link>https://huggingface.co/papers/2612.08857</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:2b6e9ca0da6e743bc741</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Majority voting, or self-consistency, samples N rollouts per question and returns the most frequent answer. The budget N is fixed in advance and paid in full on every question, including the many questions where the model returns the same answer again and again. We study first-to-repeat sampling (F2R): draw rollouts one at a time and stop the moment some answer appears twice, then return that answer. F2R needs no threshold, no confidence estimate and no training, and the question distribution se</description>
+    </item>
+    <item>
+      <title>[HF Papers] Be Precise: Enriching Pretrained Generators with Structured Attribute Control</title>
+      <link>https://huggingface.co/papers/2612.08204</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:5a33bd2c6d4f981cad40</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Modern generative models increasingly emphasize open-ended control through natural language. Yet, many real-world applications demand a different capability: the ability to precisely generate content according to a well-defined set of domain-specific attributes. Achieving such control requires learning how numerical measurements and categorical labels manifest visually, as well as how their interdependencies shape the generated content. To this end, we propose a lightweight conditioning framewor</description>
+    </item>
+    <item>
+      <title>[HF Papers] Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models</title>
+      <link>https://huggingface.co/papers/2612.10316</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:714c5492b3947f68fe51</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs. Under this protocol, we find that existing acoustic perturbation attacks lose much of their effectiveness once defenses a</description>
+    </item>
+    <item>
+      <title>[HF Papers] RiboLoop: A parameter-efficient and interpretable RNA foundation Model</title>
+      <link>https://huggingface.co/papers/2612.12434</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:730638089f9a3faea77e</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop mode</description>
+    </item>
+    <item>
+      <title>[HF Papers] Quantization Everywhere with Rotated Fourier Surrogate</title>
+      <link>https://huggingface.co/papers/2612.00568</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:787bd4dc4c7298643bc5</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified frame</description>
+    </item>
+    <item>
+      <title>[HF Papers] RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research</title>
+      <link>https://huggingface.co/papers/2612.12838</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:78fa11bffb89dde039eb</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such</description>
+    </item>
+    <item>
+      <title>[HF Papers] MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment</title>
+      <link>https://huggingface.co/papers/2612.09934</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:7eae579e4c6c930ddef8</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We propose Ascend-H3, a full-stack acceleration framework for MiniMax-H3 on NPU, involving sparse kernel designs, generation pipelines, parallelism strategies, etc. First, Video Sparse Attention (VSA) accelerates attention on GPU through dynamic block selection, but its GPU-oriented tiling yields scattered KV accesses and fragmented tiles on Ascend NPUs, limiting Cube utilization. To address these drawbacks, we redesign the VSA kernel to process selected KV blocks in groups and pack fragmented b</description>
+    </item>
+    <item>
+      <title>[HF Papers] AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent</title>
+      <link>https://huggingface.co/papers/2612.13684</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:86c189e15df08a9589f8</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call</description>
+    </item>
+    <item>
+      <title>[HF Papers] Code Any Shape: Feedforward 3D Program Generation from a Single Image</title>
+      <link>https://huggingface.co/papers/2612.11712</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:897f6d18a21a95579b15</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bri</description>
+    </item>
+    <item>
+      <title>[HF Papers] GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars</title>
+      <link>https://huggingface.co/papers/2611.38753</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:8f2605ae69fd2f47377d</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>One-shot animatable head avatar reconstruction aims to reconstruct a 3D head from a single image and animate it under novel motions. Although recent feed-forward methods have advanced the field with large regression-based transformers, it remains challenging to efficiently model detailed, expression-dependent appearance from a single input image. Consequently, they often produce avatars with stiff expressions and slow animation. In this work, we propose GauBlend, a one-step diffusion model that</description>
+    </item>
+    <item>
+      <title>[HF Papers] EdenLive: Real-Time Generative Rendering from Any Visual Reference</title>
+      <link>https://huggingface.co/papers/2612.11880</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:909af2c5ec26750eb613</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced by a coding agent or a game engine, to directly recorded videos, with a target first frame and a text prompt as input to guide the appearance. This design conveys the world state to the model through</description>
+    </item>
+    <item>
+      <title>[HF Papers] FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation</title>
+      <link>https://huggingface.co/papers/2612.13637</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:9f620411e7a4b8e27bbc</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE</description>
+    </item>
+    <item>
+      <title>[HF Papers] Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model</title>
+      <link>https://huggingface.co/papers/2612.12517</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:a5269ef522bf6b86d1fe</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's a</description>
+    </item>
+    <item>
+      <title>[HF Papers] PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction</title>
+      <link>https://huggingface.co/papers/2612.11717</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:ac4abb39fe6baf018562</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D</description>
+    </item>
+    <item>
+      <title>[HF Papers] ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting</title>
+      <link>https://huggingface.co/papers/2612.02194</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:d06be5c815bd5fbc39fd</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and contact geometry. Kinematic mappings provide robot commands, but preserving the demonstrated object motion often requires further optimization for each trajectory. We present ReDexT, a shared residual policy that adjusts these commands using the execution state and reference motion. Our training combines control augmentation with broader motion coverage to improve generalization</description>
+    </item>
+    <item>
+      <title>[HF Papers] MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion</title>
+      <link>https://huggingface.co/papers/2612.13005</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:dcdc4dce60380fe588d3</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the</description>
+    </item>
+    <item>
+      <title>[HF Papers] Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation</title>
+      <link>https://huggingface.co/papers/2612.09674</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e6a5b257c30ec3502120</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice, however, understanding and generation place different demands on a shared backbone: understanding emphasizes high-level semantics, whereas generation requires fine-grained spatial detail. In our gradient analysis, the two tasks show little conflict in their optimization directions, as their gradien</description>
+    </item>
+    <item>
+      <title>[HF Papers] HarnessTax: How Much Does the Harness Matter for Coding Agents?</title>
+      <link>https://huggingface.co/papers/2612.05657</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e6e491cb8f982f41eb85</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models in three production harnesses (Claude Code, Codex, Pi) on four benchmarks: SWE-bench Lite, Terminal-</description>
+    </item>
+    <item>
+      <title>[HF Papers] Armil: Verifiable Recursive Self-Improvement of AI Infrastructure</title>
+      <link>https://huggingface.co/papers/2612.11567</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e84ed00ac9dd425ca157</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and c</description>
+    </item>
+    <item>
+      <title>[HF Papers] OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents</title>
+      <link>https://huggingface.co/papers/2612.13675</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:fa4661ccffdefff1d938</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction met</description>
+    </item>
+    <item>
+      <title>[HF Papers] DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data</title>
+      <link>https://huggingface.co/papers/2612.09718</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:fa7049993960eedaf5b2</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transforms raw human data into high-quality dexterous manipulation demonstrations through filtering, retarg</description>
+    </item>
+    <item>
+      <title>[HF Papers] LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation</title>
+      <link>https://huggingface.co/papers/2612.07734</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:fca778a2302d976156a5</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant and the controller only needs to map visual and proprioceptive observations to actions. We present LiteVA, a 9.54M-parameter task-conditioned vision-action policy that replaces free-form language with a canonical task ID and spends its capa</description>
+    </item>
     <item>
       <title>[HF Papers] LoopMax: Aggressive Speculative Decoding for Looped Transformers</title>
       <link>https://huggingface.co/papers/2612.11533</link>
@@ -49,6 +238,13 @@
       <description>Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant observations. Although video agents inspired by "thinking with images" introduce interactive visual tools, many still rely on coarse initial frame scans to localize candidate regions, which has challenged the resolution of the fundamental trade-off between temporal coverage and sampling density. To</description>
     </item>
     <item>
+      <title>[HF Papers] Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning</title>
+      <link>https://huggingface.co/papers/2612.04778</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:1743184caff082764622</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficult to describe precisely in text. Latent visual CoT can encode these details in continuous visual tokens, though gains in perception can come at the cost of analytical reasoning. We introduce Chain-of-Multimodal-Thought (CoMT), which interleaves free-form text with continuous visual thoughts to impro</description>
+    </item>
+    <item>
       <title>[HF Papers] Scaling Enables Generalist Brain MRI Foundation Models</title>
       <link>https://huggingface.co/papers/2612.07385</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:17b62c12070b61cbc67f</guid>
@@ -75,6 +271,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:269a30151a0e319ffd8b</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions</description>
+    </item>
+    <item>
+      <title>[HF Papers] UniWAVE: Unifying World as Video for Embodied Intelligence</title>
+      <link>https://huggingface.co/papers/2612.11656</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:2a35d5970eec19eba322</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. Recent approaches seek to bridge this gap by rendering actions directly i</description>
     </item>
     <item>
       <title>[HF Papers] MemCWM: Memory for Revisits in Code World Models</title>
@@ -203,6 +406,13 @@
       <description>In this paper, we present CHARM, a Compressible Hilbert Order AutoRegressive Model that jointly considers spatial locality and inference efficiency in generation-order design. CHARM adopts the Hilbert order, a recursively constructed traversal that keeps contiguous intervals in the generation sequence spatially concentrated. By introducing the notion of β-Hölder locality, we prove that the Hilbert order achieves the optimal exponent β=1/2, which in turn guarantees high local-context coverage. In</description>
     </item>
     <item>
+      <title>[HF Papers] How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies</title>
+      <link>https://huggingface.co/papers/2612.11710</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:6ec893cb35ed4265eaf8</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation.</description>
+    </item>
+    <item>
       <title>[HF Papers] DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?</title>
       <link>https://huggingface.co/papers/2612.08887</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:70fb45e9d641b8170268</guid>
@@ -231,6 +441,27 @@
       <description>As large language models (LLMs) become embedded across news production and distribution, including writing, editing, agentic journalism, and recommendation systems, they increasingly shape the emotional framing through which news influences public perception and interpretation. We introduce PATHOS, which evaluates emotional narrative in long-form LLM-generated news by combining a controlled, event-matched news corpus and generation protocol, a two-track affective evaluation framework, and segmen</description>
     </item>
     <item>
+      <title>[HF Papers] LoopViM: Looped Visual Memory Transformer</title>
+      <link>https://huggingface.co/papers/2612.11715</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:7692064905de619e3971</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteratio</description>
+    </item>
+    <item>
+      <title>[HF Papers] WorldBind: Explicit Correspondence Makes 4D Composition Easy</title>
+      <link>https://huggingface.co/papers/2612.11686</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:7dd8fc4104740b4b1dcd</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs m</description>
+    </item>
+    <item>
+      <title>[HF Papers] Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning</title>
+      <link>https://huggingface.co/papers/2612.11154</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:7e02880337220f4f03cb</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Existing Tool-Integrated Visual Reasoning (TIVR) systems predominantly adopt a single-agent ReAct paradigm, where reasoning history, intermediate visual observations, and tool execution traces accumulate within a shared context window. As user queries become more complicated, this increasingly cluttered context degrades planning efficiency and limits scalability on complicated visual reasoning tasks. We present SAGE, a unified agentic harness for scalable TIVR through skill-routed agentic delega</description>
+    </item>
+    <item>
       <title>[HF Papers] Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages</title>
       <link>https://huggingface.co/papers/2612.10041</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:7e75e0bcb89431ac6fa2</guid>
@@ -257,6 +488,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:8569d8b42d315f4066be</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Off-the-shelf unified image models such as 33B MiniMax-H3-Image, FLUX.1-Kontext, and Qwen-Image-Edit-2511 synthesize crisp textures yet collapse to 11.33-16.74 dB PSNR across 429 degraded public restoration scenes due to spatial drift, chromatic hallucination, and semantic fabrication. We present Omni-H3-Image (Omni-H3), an approximate three-stage constrained posterior projection framework over unmodified MiniMax-H3-Image and Qwen3-VL-32B using only a 0.92M-parameter auxiliary weather pre-condit</description>
+    </item>
+    <item>
+      <title>[HF Papers] Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation</title>
+      <link>https://huggingface.co/papers/2612.00324</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:89e958674ad62cf54740</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds. For ten seconds of speech, Wav2Nano requires 0.840 billion floating-point operations (GFLOPs), compared with 360.624 GFLOPs for WavLM and 1.564 GFLOPs for a Wav2Small reimplementation. On one Apple M3 CPU thread, Wav2Nano scored the same window in 19.52 ms</description>
     </item>
     <item>
       <title>[HF Papers] Nanolize Code with Agents</title>
@@ -301,11 +539,25 @@
       <description>Diffusion Transformers (DiTs) have strong generative capabilities, but their large parameter counts limit deployment efficiency. Existing depth-pruning approaches reduce model size by removing redundant Transformer blocks directly, often at the cost of degraded generation quality. We propose TinyLoop, a parameter-efficient framework that combines structured depth pruning with selective, weight-shared reuse of retained blocks to recover computational depth. Our key observation is that retained bl</description>
     </item>
     <item>
+      <title>[HF Papers] Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought</title>
+      <link>https://huggingface.co/papers/2612.07018</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:9f6359593009d30718cc</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Accurate Oracle Bone Inscriptions (OBI) interpretation often involves progressive visual focusing and contextual reasoning, characteristics commonly observed in expert workflows. While recent Multimodal Large Language Models (MLLMs) demonstrate promising OBI understanding capabilities, their holistic perception paradigm tends to process the entire rubbing as a monolithic visual input, overlooking the intrinsic reading order of the inscribed characters. To address this problem, we construct OBI-G</description>
+    </item>
+    <item>
       <title>[HF Papers] Unified Continuous Diffusion for Multimodal Modeling</title>
       <link>https://huggingface.co/papers/2612.06732</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:b016b19073dedce5fcc6</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous text latents in parallel. We study Unified Continuous Diffusion, a UMM that generates both text and ima</description>
+    </item>
+    <item>
+      <title>[HF Papers] Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4</title>
+      <link>https://huggingface.co/papers/2612.10752</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:b0bb3a8889c9ce2c3cb4</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear threshold unit achieves at most 3/4 (75%) accuracy without parameterized hidden layers. Preserving that affine impossibility theorem intact, we prove--both formally in the Lean 4 kernel and empirically under continuous Gaussian perturbations--that a single procedural boundary neuron parameterized by one three-scalar coordinate seed Θ= (c</description>
     </item>
     <item>
       <title>[HF Papers] LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction</title>
@@ -348,6 +600,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:c1d3c0892522686c9dbf</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that converts source demonstrations into real-ready training data without collecting task-</description>
+    </item>
+    <item>
+      <title>[HF Papers] Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation</title>
+      <link>https://huggingface.co/papers/2609.33066</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:c900dfc90d61acae0f4e</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Conventional neural architectures store O(W) floating-point weight tensors, creating memory bottlenecks and preventing native execution inside deterministic virtual machines such as the Ethereum Virtual Machine (EVM). While feedforward ReLU verification is NP-complete via SMT and bound-propagation tools (Reluplex, Marabou, alpha,beta-CROWN, VNN-COMP), unbounded orbit halting over continuous domains is undecidable in the Blum-Shub-Smale model. We present Version 3 of our two-tier constant-storage</description>
     </item>
     <item>
       <title>[HF Papers] RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning</title>
@@ -441,270 +700,11 @@
       <description>AI interpretability has a false-positive problem: its methods can yield convincing explanations even for untrained networks. While recent work has documented many such failures and the controls that catch them, it remains unclear whether these best practices have been adopted in making interpretability claims more statistically rigorous. To address this, we organize this knowledge into an expert-curated taxonomy of claim types, method families and risks in interpretability research, paired with</description>
     </item>
     <item>
-      <title>[HF Papers] Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds</title>
-      <link>https://huggingface.co/papers/2611.39809</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:f9d797da78ca7b70bb74</guid>
+      <title>[HF Papers] All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis</title>
+      <link>https://huggingface.co/papers/2612.09309</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:f7698b258285dbe6e111</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence. We introduce Embodied Virtual-to-Real Agents (EVA), a conceptual framework for a progressive transition from virtual agency to physical intelligence. Environme</description>
-    </item>
-    <item>
-      <title>[HF Papers] CarryQ: Temporal Error Compensation for Robot Action Tokenization</title>
-      <link>https://huggingface.co/papers/2611.35389</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:fe51ba169dd37e896530</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Accurately reconstructing individual robot actions does not necessarily preserve the motion commanded by their sequence. In fine manipulation, small quantization errors can reinforce across successive movements, producing substantial cumulative discrepancies that pointwise accuracy fails to capture. We investigate this temporal error structure in robot action tokenization and introduce CarryQ, a residual-feedback encoder that enables later token choices to compensate for earlier rounding errors</description>
-    </item>
-    <item>
-      <title>[HF Papers] GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos</title>
-      <link>https://huggingface.co/papers/2611.40739</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:12e4f09e992c79d4b2a2</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexterous manipulation also demands more complex coordination and contact control, resulting in conservat</description>
-    </item>
-    <item>
-      <title>[HF Papers] VideoPkg: Bringing Code-as-Action to Small Video Agents</title>
-      <link>https://huggingface.co/papers/2612.06392</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:2214b2e7d53f6e59edb3</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning. We introduce VideoPkg to reduce the burden of writing code for video reasoning. I</description>
-    </item>
-    <item>
-      <title>[HF Papers] BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance</title>
-      <link>https://huggingface.co/papers/2612.07612</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:23198c0c2ec47ba94d13</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Proactive streaming video assistants must repeatedly decide when to speak, while avoiding premature, repetitive, or incorrect statements. Continuous monitoring is essential, but useful responses are sparse. We present BLIP-Live-Jev, a framework that separates a dedicated Jev-style response controller from a response generation model. Formulating response decisions as an LLM-based classification task combines the strengths of pretrained VLMs with the inference efficiency gained by avoiding iterat</description>
-    </item>
-    <item>
-      <title>[HF Papers] Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction</title>
-      <link>https://huggingface.co/papers/2611.39249</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:246df11ca5061ba83795</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it. Steering adjusts a policy toward a desired outcome at test time, interactively or autonomously, but earlier methods act on the initial noise of the policy's sampler and struggle to change the action distribution sufficiently. We show that a correct</description>
-    </item>
-    <item>
-      <title>[HF Papers] BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation</title>
-      <link>https://huggingface.co/papers/2612.04855</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:26e67dd0c72369b082ff</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Generating 3D assets from text, images, or multiple views requires reconciling semantic understanding with geometric precision. Yet existing 3D generators largely specialize in individual input modalities, and it remains unclear how to unify them without sacrificing generation quality. We introduce BLIP-3D, a unified model for text-to-3D, image-to-3D, and multi-view-to-3D generation. BLIP-3D conditions a shared native 3D generator on complementary vision-language and dense visual representations</description>
-    </item>
-    <item>
-      <title>[HF Papers] NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems</title>
-      <link>https://huggingface.co/papers/2612.06455</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:2afdf11d390a30a6524f</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here we measure the limit of central coordination in LLM multi-agent systems and show when mechanisms from leaderless animal groups do better. In three test beds with up to 1,024 agents (collective decisions of animal groups, a drone rescue and an epidemic response), we compare a coordi</description>
-    </item>
-    <item>
-      <title>[HF Papers] Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models</title>
-      <link>https://huggingface.co/papers/2612.07331</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:2edd570c941b4186126f</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations. The cause is a suspicion of</description>
-    </item>
-    <item>
-      <title>[HF Papers] WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents</title>
-      <link>https://huggingface.co/papers/2612.02298</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:3081ab748173611bc8d3</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric knowledge rather than page content, thus producing plausible yet unsupported results. Furthermore, answer-only grading misses such failures in the execution process. Therefore, we address this with WebRelay, a plan-first, phrase-last synthesis framework that locks cross-site routes, deliverables, and</description>
-    </item>
-    <item>
-      <title>[HF Papers] AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems</title>
-      <link>https://huggingface.co/papers/2612.06945</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:3aafca91ea8132c31483</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench,</description>
-    </item>
-    <item>
-      <title>[HF Papers] Synthetic Triangulation Matting for Translucent Color-Key Assets</title>
-      <link>https://huggingface.co/papers/2612.02063</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:3d802a33f3ab75630b78</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Translucent structures such as veils, glassware, and thin fabrics cannot be uniquely separated from a single uniform screen because three RGB channels must specify both foreground color and alpha. Classical triangulation resolves this ambiguity by photographing the subject against two known backgrounds, yet pre-generated illustration assets exist on one screen and cannot be reshot. We propose Synthetic Triangulation Matting (STM), a multi-observation method that prompts an instruction-guided ima</description>
-    </item>
-    <item>
-      <title>[HF Papers] Denoising Predictive Coding: End-to-End Generative World Models</title>
-      <link>https://huggingface.co/papers/2612.07941</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:432d3a5c0291a3f7c297</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predict</description>
-    </item>
-    <item>
-      <title>[HF Papers] Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation</title>
-      <link>https://huggingface.co/papers/2612.05610</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:434ae46f7876f8e5a5df</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spatiotemporal prior of a pretrained video model can be repurposed for this task. Our key insight is that a plausible visual transition must preserve the identity of parts as one shape morphs into the other, allowing correspondence to be treated as a by-product of temporal coherence. We introduce Generate, Track,</description>
-    </item>
-    <item>
-      <title>[HF Papers] Probing Pretrained Image Generators for Universal Vision Tasks</title>
-      <link>https://huggingface.co/papers/2612.04585</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:454e64929cde0765099e</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand exact pixel layouts and output formats. We hypothesize that such large-scale pretraining already gives these models broad visual knowledge, and that all we need is a better method to bring it out. In this research, we find that a good probing method can be as simple as modulating layer feature outputs while keeping all pretrained weights frozen. With guidance from even a single v</description>
-    </item>
-    <item>
-      <title>[HF Papers] EventWorld: Forecasting Future Geometry from Events Alone</title>
-      <link>https://huggingface.co/papers/2612.03691</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:463368692a79997da4b8</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Recent geometry world models accurately forecast future geometry from RGB videos. However, forecasting depends on scene motion, which RGB frames capture poorly under fast motion and extreme illumination. Event cameras instead respond directly to motion with microsecond temporal resolution and high dynamic range. In this paper, we propose EventWorld, a novel framework that exploits this property to forecast future geometry from events alone. Our key insight is that forecasting geometry requires s</description>
-    </item>
-    <item>
-      <title>[HF Papers] The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions</title>
-      <link>https://huggingface.co/papers/2612.05783</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:59390ba078c64ee6318f</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for black-box generators and constrain the student to the teacher's distribution. Direct fine-tuning supervises forward-noised data, leaving the model's sampling states unsupervised. We propose Data-aligned Rollout Distribution Matching (DaRo), with supervision signals derived solely from target images. DaRo constructs a distribution corridor by matching rollout-state distributions at e</description>
-    </item>
-    <item>
-      <title>[HF Papers] Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning</title>
-      <link>https://huggingface.co/papers/2612.07087</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:604eb7dd8871b8961047</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>World-action models (WAMs) seek to improve robot policies by generating future observations, but visual generative modeling is computationally costly and targets flow velocities along denoising trajectories rather than environmental changes relevant to robot actions. We therefore argue for directly learning visual latent dynamics (VLD), defined as feature differences across video frames in visual latent space. In this work, we propose VLD-WAM, featuring a feedforward visual stream that predicts</description>
-    </item>
-    <item>
-      <title>[HF Papers] A symplectic genus 2 surface in an exotic CP^2#2mathbb{CP}^2 with simply connected complement</title>
-      <link>https://huggingface.co/papers/2612.00541</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:609d0089a6178f2da101</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Let B denote the simply connected minimal symplectic closed 4-manifold homeomorphic to CP^2#2mathbb{CP}^2 constructed in arXiv:2608.21997. We show that B contains a square-zero genus-two symplectic surface Σ with trivial normal bundle and simply connected complement.</description>
-    </item>
-    <item>
-      <title>[HF Papers] Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples</title>
-      <link>https://huggingface.co/papers/2612.06456</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:6163f11368480307c38c</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution can improve the factual consistency of large langu</description>
-    </item>
-    <item>
-      <title>[HF Papers] WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation</title>
-      <link>https://huggingface.co/papers/2611.34292</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:661eb061e7ee84e039cc</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing and stateful widget transitions. Examining existing training pipelines reveals two bottlenecks: (1) in forward data synthesis (X -&gt; Y), writing the specification X before code execution leaves unimplemented or altered requirements in X as supervision noise; and (2) in reinforcement learning, scalar r</description>
-    </item>
-    <item>
-      <title>[HF Papers] CoRe: Jointly Learning Contextual Representations for Understanding and Generation</title>
-      <link>https://huggingface.co/papers/2611.31397</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:714bc1042c705a79ffa3</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise. With 383M parameters trained on CC12M and no pretrained language model, text encoder, or VAE at inference, CoRe matches a same-data contrastive-only baseline in global underst</description>
-    </item>
-    <item>
-      <title>[HF Papers] Inverse VFX: Recovering Executable Effect Trees from Text and Video</title>
-      <link>https://huggingface.co/papers/2612.03822</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:72e918af28e25aadde7d</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently. To make effect generation executable and learnable, we cast it as an inverse problem: given a text description and, optionally, frames sampled from a reference video, recove</description>
-    </item>
-    <item>
-      <title>[HF Papers] The Style of Thinking: Linguistic Fingerprints of Reasoning Traces</title>
-      <link>https://huggingface.co/papers/2612.07718</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:76f2798752ba044be686</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinking LLMs across three model families and four reasoning benchmarks, using morpho-syntactic, syntactic, and lexical features. We find that models exhibit distinct linguistic styles, whose distinctiveness decreases with mod</description>
-    </item>
-    <item>
-      <title>[HF Papers] The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open</title>
-      <link>https://huggingface.co/papers/2611.02509</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:782a7955303566a89dcd</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning can pass on unwanted traits. The intuitive defence is to find and forbid the tokens through which a trait shows, but how a trait's trace behaves under such bans, and what of it a student learns, has not been resolved. We closed a trait's outlets one by one in two stress tests, a preference chain and a</description>
-    </item>
-    <item>
-      <title>[HF Papers] One2multi Learning</title>
-      <link>https://huggingface.co/papers/2611.35696</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:786a6ead4bf08e3faf32</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Training models to perform visual tasks typically requires task-specific annotations, which become increasingly costly to collect as scene complexity grows. Inspired by humans' ability to acquire visual knowledge from a few single-object examples, we introduce one2multi learning: learning from single-object images with category labels to perform multiple visual tasks in multi-object scenes. To evaluate this capability, we establish a related benchmark comprising an unlabeled single-object base d</description>
-    </item>
-    <item>
-      <title>[HF Papers] Robots Should Not Start Over</title>
-      <link>https://huggingface.co/papers/2612.05284</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:78e184ec0c0f6723147b</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before, instead of starting over. We present SnowBall, a framework that turns past robot executions into reusable experience for a frozen vision-language model (VLM). A memory agent first turns execution records into conditional</description>
-    </item>
-    <item>
-      <title>[HF Papers] ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments</title>
-      <link>https://huggingface.co/papers/2612.04464</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:82a60e5dabb9b5bdab91</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday buil</description>
-    </item>
-    <item>
-      <title>[HF Papers] Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents</title>
-      <link>https://huggingface.co/papers/2612.07857</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:836509e3eeb332cf2ff9</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization conte</description>
-    </item>
-    <item>
-      <title>[HF Papers] MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale</title>
-      <link>https://huggingface.co/papers/2612.07395</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:840037e38af4fcea85ee</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA wit</description>
-    </item>
-    <item>
-      <title>[HF Papers] MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents</title>
-      <link>https://huggingface.co/papers/2612.07271</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:87dfd41a706e1f538a55</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grai</description>
-    </item>
-    <item>
-      <title>[HF Papers] Rethinking Text-First Pretraining for Audio Language Models</title>
-      <link>https://huggingface.co/papers/2612.06721</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:8823c2ac3957c9c4bcce</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining. This text-first strategy reuses an already capable linguistic backbone, but it also commits part of the total training budget to a text-only objective before the model begins joint text--audio learning. Determining whether this se</description>
-    </item>
-    <item>
-      <title>[HF Papers] ProxyCam: Extreme-View Video Reshooting with Proxy Representation</title>
-      <link>https://huggingface.co/papers/2612.00794</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:a29a474923aeffb3bf97</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We propose ProxyCam, a proxy-conditioned framework for video reshooting under extreme viewpoint changes. This requires accurately inferring how scene content appears from a new viewpoint and synthesizing previously unseen regions while preserving consistency with the source video. Existing camera-conditioned methods struggle to infer target-view structure from ambiguous geometric cues, while reconstruction-based methods provide insufficient guidance in regions missing from the recovered geometry</description>
-    </item>
-    <item>
-      <title>[HF Papers] PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game</title>
-      <link>https://huggingface.co/papers/2612.07628</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:a3b46a0d310d20bd4665</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including</description>
-    </item>
-    <item>
-      <title>[HF Papers] CodeV: Taming Video Generation via Agentic Coding</title>
-      <link>https://huggingface.co/papers/2612.07890</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:a3cc4c6bb5c2643f34b1</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generati</description>
-    </item>
-    <item>
-      <title>[HF Papers] StereoViT: Stereo Vision Transformer for Robust Robot Manipulation</title>
-      <link>https://huggingface.co/papers/2612.07985</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:ab6a2d309135a6cf782e</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inducti</description>
-    </item>
-    <item>
-      <title>[HF Papers] Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes</title>
-      <link>https://huggingface.co/papers/2611.36923</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:ae0bcf2469c06c72650c</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of viewing and pushing only through costly lookahead or hand-tuned heuristics. We propose DiVE (Decomposed Visibility Estimator), a learned model that predicts two decomposed visibility maps: a view-resolvab</description>
-    </item>
-    <item>
-      <title>[HF Papers] Asynchronous Agentic Poisoning</title>
-      <link>https://huggingface.co/papers/2612.06851</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:afc306349ee99a8d2e85</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delaye</description>
+      <description>The Platonic Representation Hypothesis posits that as neural networks become more capable, their internal representations converge toward a shared model of the world that generated their data, regardless of architectures, objectives, or modalities. Chess is a natural testbed: positions have ground truth value, and public models differ widely in training data, training objective (human imitation, self-play, distillation), architecture (square-token transformers, a convolutional network, a transfo</description>
     </item>
   </channel>
 </rss>
