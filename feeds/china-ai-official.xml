@@ -5,7 +5,14 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>Qwen、Kimi、MiniMax、智谱、DeepSeek、腾讯 HY 的官方发布与重要变更</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[Qwen] Qwen-SVG：以纯代码表示统一生成视觉、语言与音频</title>
+      <link>https://qwen.ai/blog?id=qwen-svg</link>
+      <guid isPermaLink="false">urn:ai-rss:Qwen:697bdb4187ed92c19596</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+      <description>多模态智能的核心挑战在于模态间的语义对齐。 语言以符号承载显式语义，视觉以像素记录时空变化，音频以波形刻画声学动态。视觉与音频通常需映射至隐空间以提取语义，但其表征往往隐式且难以解释。 要从根本上弥合模态间的语义鸿沟，就需要一种显式、统一且可解释的表征。</description>
+    </item>
     <item>
       <title>[腾讯 HY] 新增支持 Hy3D Polygen Flash Image 3.0、Hy3D Polygen Flash Mesh 3.0模型。</title>
       <link>https://cloud.tencent.com/document/product/1823/130675</link>
@@ -194,13 +201,6 @@
       <guid isPermaLink="false">urn:ai-rss:DeepSeek:22668601dc651767a5db</guid>
       <pubDate>Thu, 13 Aug 2026 12:00:00 +0000</pubDate>
       <description>DeepSeek-V4-Pro 正式版已同步在 APP、网页端和 API 更新上线。API 调用方式不变，模型名设置为 deepseek-v4-pro ，即可使用最新版本。</description>
-    </item>
-    <item>
-      <title>[MiniMax] MiniMax Music 3.0: Next-Generation Open-Weights, Production-Ready &amp; Versatile Music Model</title>
-      <link>https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model</link>
-      <guid isPermaLink="false">urn:ai-rss:MiniMax:e8346da5cb44c235fa05</guid>
-      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Today, we are introducing MiniMax Music 3.0, our next-generation music generation model. Given a creative concept and optional lyrics, the model composes, arranges, performs, and produces a complete s</description>
     </item>
   </channel>
 </rss>
