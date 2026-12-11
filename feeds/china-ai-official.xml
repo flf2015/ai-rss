@@ -195,12 +195,5 @@
       <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
       <description>2026-08-19 GLM-5.3 新一代旗舰模型上线 💬 GLM-5.3 更强的编程能力：GLM-5.3 的编程能力大幅提升，在智谱内部 Z.ai Code Bench 上较 GLM-5.2 提升了 50%，在包括 Terminal Bench 3.0 等公开基准测试中达到开源模型 SOTA 水平 涌现的网络安全能力：在白盒代码审查与漏洞发现持平 Mythos 5，已联合多个中国安全团队测试并累计发现 2436 个漏洞（1097 个中高危）</description>
     </item>
-    <item>
-      <title>[DeepSeek] DeepSeek-V4-Pro 更新</title>
-      <link>https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4-pro-更新</link>
-      <guid isPermaLink="false">urn:ai-rss:DeepSeek:22668601dc651767a5db</guid>
-      <pubDate>Thu, 13 Aug 2026 12:00:00 +0000</pubDate>
-      <description>DeepSeek-V4-Pro 正式版已同步在 APP、网页端和 API 更新上线。API 调用方式不变，模型名设置为 deepseek-v4-pro ，即可使用最新版本。</description>
-    </item>
   </channel>
 </rss>
