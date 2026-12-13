@@ -139,12 +139,5 @@
       <pubDate>Mon, 02 Nov 2026 04:13:51 +0000</pubDate>
       <description>moonshotai 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
     </item>
-    <item>
-      <title>[HF tencent] tencent/Hy4</title>
-      <link>https://huggingface.co/tencent/Hy4</link>
-      <guid isPermaLink="false">urn:ai-rss:HF tencent:f2fa4f4d666a1f43fcc8</guid>
-      <pubDate>Thu, 29 Oct 2026 08:29:16 +0000</pubDate>
-      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
-    </item>
   </channel>
 </rss>
