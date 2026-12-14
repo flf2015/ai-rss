@@ -5,7 +5,14 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>腾讯云 TokenHub 新增支持的国产模型</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[TokenHub] 新增支持 MiniMax-M4-HighSpeed 模型。</title>
+      <link>https://cloud.tencent.com/document/product/1823/130675</link>
+      <guid isPermaLink="false">urn:ai-rss:TokenHub:684d97ce15f79288f356</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>新增支持模型：新增支持 MiniMax-M4-HighSpeed 模型。</description>
+    </item>
     <item>
       <title>[TokenHub] 新增支持 MiniMax-M4模型。</title>
       <link>https://cloud.tencent.com/document/product/1823/130675</link>
