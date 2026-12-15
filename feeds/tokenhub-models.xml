@@ -146,12 +146,5 @@
       <pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
       <description>新增支持模型：新增支持 DeepSeek-V4-Flash-Vision-Exp 原厂直供模型。</description>
     </item>
-    <item>
-      <title>[TokenHub] 新增支持 GLM-5.3 模型。</title>
-      <link>https://cloud.tencent.com/document/product/1823/130675</link>
-      <guid isPermaLink="false">urn:ai-rss:TokenHub:8af3008f433f7cc67ffe</guid>
-      <pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Token Plan 企业版：新增模型：新增支持 GLM-5.3 模型。</description>
-    </item>
   </channel>
 </rss>

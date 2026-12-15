@@ -11,7 +11,7 @@
       <link>https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新</link>
       <guid isPermaLink="false">urn:ai-rss:DeepSeek:cc314874e530670b0373</guid>
       <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-      <description>DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT GPU 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。</description>
+      <description>DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。</description>
     </item>
     <item>
       <title>[Qwen] Qwen-SVG：以纯代码表示统一生成视觉、语言与音频</title>
