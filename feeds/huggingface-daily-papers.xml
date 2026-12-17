@@ -70,6 +70,13 @@
       <description>Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separat</description>
     </item>
     <item>
+      <title>[HF Papers] Online Context Distillation: Learning from a Single Forward Pass</title>
+      <link>https://huggingface.co/papers/2612.26372</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:68766d49f82da0202a13</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (document) tokens in the attention computation and use the block-wise residual as the target for ridge re</description>
+    </item>
+    <item>
       <title>[HF Papers] Cardea: Learning How Much Robot Policies Should Rely on Imagination</title>
       <link>https://huggingface.co/papers/2612.27229</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:6c4d297571ddd89b5e2f</guid>
@@ -98,6 +105,13 @@
       <description>Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitched equirectangular projection (ERP) inputs, leaving dual-fisheye stitching as a separate step, and c</description>
     </item>
     <item>
+      <title>[HF Papers] Memory Enables Continual Improvement of Biomedical AI Agents</title>
+      <link>https://huggingface.co/papers/2612.24873</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:830c9be94c8aefa79da6</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrec</description>
+    </item>
+    <item>
       <title>[HF Papers] Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses</title>
       <link>https://huggingface.co/papers/2612.21769</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:8ea03dae5269803b74f3</guid>
@@ -110,6 +124,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:906fbd313f72e8331363</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the properties of context conditioning in VLAs, we decompose context into four levels (perception, knowledg</description>
+    </item>
+    <item>
+      <title>[HF Papers] Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles</title>
+      <link>https://huggingface.co/papers/2612.15943</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:a2b64a151fc3bedf1114</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optima</description>
     </item>
     <item>
       <title>[HF Papers] AuraWorld: An Agent Harness for Self-Evolving Code to World</title>
@@ -175,6 +196,13 @@
       <description>The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noi</description>
     </item>
     <item>
+      <title>[HF Papers] Fast Weight External Memory</title>
+      <link>https://huggingface.co/papers/2612.27029</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:c2db8bfa1058e43e682c</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight programming. Experiments on long-context benchmarks show that our fast weight memory allows fixed-window language models to recall evicted information across long horizons without test-time gradients, enabling efficient, cons</description>
+    </item>
+    <item>
       <title>[HF Papers] Grounding Dexterous World Action Models in Physical Representations</title>
       <link>https://huggingface.co/papers/2612.24998</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:c7447afed1298ed89a38</guid>
@@ -224,11 +252,25 @@
       <description>Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environ</description>
     </item>
     <item>
+      <title>[HF Papers] Apriel Agent Preview: Efficient Post-Training for Enterprise Agents</title>
+      <link>https://huggingface.co/papers/2612.25636</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e8f2bc75225bcc006567</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal. We use AutoSynthData, an agentic task generation pipeline that creates verifiable problems targeting specific capability gap</description>
+    </item>
+    <item>
       <title>[HF Papers] Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration</title>
       <link>https://huggingface.co/papers/2612.07094</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:f55acf1239d3833b7319</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However, existing methods typically determine collaboration through response-level confidence or fixed escalation rules, overlooking step-level failures in reasoning trajectories and the need for adaptive interventions tailored to different failure patterns. To address these problems, we propose step-level R</description>
+    </item>
+    <item>
+      <title>[HF Papers] WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search</title>
+      <link>https://huggingface.co/papers/2612.26861</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:f94a2b569d2e14739fa4</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for federated search over the open web and to find them through SearchAction markup from schema.org, with which a website declares a URL template for its own search. To the best of our knowledge, we are the</description>
     </item>
     <item>
       <title>[HF Papers] 360°-JEPA: Latent Prediction Is All You Need</title>
@@ -663,48 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:87a4641c6921fbf28b26</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>Large language models are increasingly trained and deployed in lower-precision formats such as 4-bit and 8-bit floating point. Yet most public recipes for reinforcement-learning (RL) post-training convert such a model to 16-bit or train adapters on its frozen quantised weights. We show that a model released in a low-precision format can be post-trained with RL end to end in that format: the rollout engines and the trainer's forward and backward passes use the low-precision weights, and the resul</description>
-    </item>
-    <item>
-      <title>[HF Papers] Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions</title>
-      <link>https://huggingface.co/papers/2612.04027</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:8e130d929a7ee22ad89a</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording. System One models such as Jev answer such questions in a single forward pass with calibrated probabilities, read from typed output heads, and Qwen-Audio-Jev brought this interface to audio. These heads are fixed in size: one weight row per option slot up to a hard maximum (64 choices in Qwen-Audio-Jev, 255 in Jev), and a separate head for</description>
-    </item>
-    <item>
-      <title>[HF Papers] AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models</title>
-      <link>https://huggingface.co/papers/2612.21728</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:938e44db110ff14c9002</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors</description>
-    </item>
-    <item>
-      <title>[HF Papers] Dual Stream Visual Perception for High-Frame-Rate Video Understanding</title>
-      <link>https://huggingface.co/papers/2612.21727</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:a8dfc76226ebc647e28c</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Mainstream Video Large Language Models (Video-LLMs) rely on a single static image-semantic visual encoder paired with sparse frame sampling. While effective for general scene comprehension, this single-stream paradigm fundamentally struggles with high-frame-rate video understanding: static semantic encoders lack native temporal modeling and remain insensitive to rapid, fine-grained variations even with denser sampling, whereas native video encoders capture continuous dynamics but lack high-level</description>
-    </item>
-    <item>
-      <title>[HF Papers] Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation</title>
-      <link>https://huggingface.co/papers/2612.21036</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:ab631cbd2627f9b1db1f</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CUDA port on an NVIDIA H100. Timing covers the entire program, including host computation and data transfers. We evaluate fifteen model-agent configurations. Pass rate is the fraction of tasks an agent solves, and speedup</description>
-    </item>
-    <item>
-      <title>[HF Papers] EraseAnything: A Unified Video Eraser for Objects and Overlays</title>
-      <link>https://huggingface.co/papers/2612.20776</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:b1f05e8d13982679ac7d</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Removing a selected object can also require removing its shadow or reflection outside the mask, whereas an instruction to erase an overlay may leave its location entirely unspecified. We present EraseAnything, which conditions full-frame reconstruction on spatial or semantic selection and learns complete edits from incomplete cues using paired clean videos. Source--clean differences strengthen supervision for associated changes beyond the selected object, while a training-only occupancy head tea</description>
-    </item>
-    <item>
-      <title>[HF Papers] Auditing Rank-Based Evaluation with Finite Reference Banks</title>
-      <link>https://huggingface.co/papers/2612.21959</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:b20d30e302da39a4a6cc</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>When spatial support is sparse, a rank test can lose precisely the cases a calibrated alternative would reject. We audit an earthquake test that fits and scores the same simulated catalogs and drops observed events outside their support. With 10,000 reference catalogs per day in California, the test returned no verdict for 11 of 980 simulated targets. It passed 874 cases and leave-one-out passed 876, with 64 reversals among the 969 valid pairs. On identical draws from a neural point process, ref</description>
     </item>
   </channel>
 </rss>
