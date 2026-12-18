@@ -224,6 +224,13 @@
       <description>About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to a</description>
     </item>
     <item>
+      <title>[HF Papers] BSM Atlas: Forces and Matter Beyond the Standard Model</title>
+      <link>https://huggingface.co/papers/2612.27739</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:7a2e92d4cb60cd409e1e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026.</description>
+    </item>
+    <item>
       <title>[HF Papers] RoboForcing: Streaming Action-Conditioned World Models across Embodiments</title>
       <link>https://huggingface.co/papers/2612.28590</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:7c66bdeb5ef9775a8599</guid>
@@ -236,6 +243,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:87395a81073423f49083</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP-unrelated outputs. We identify saturated prompts, which produce the IP for nearly every seed, whether they name it (named) or only describe its attributes (attribute-based). On these prompts, steering the generation away from the IP is not enough to avoid it, and a protection must provide an altern</description>
+    </item>
+    <item>
+      <title>[HF Papers] Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning</title>
+      <link>https://huggingface.co/papers/2612.22924</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:898258cb11b03bb9b1a0</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-con</description>
     </item>
     <item>
       <title>[HF Papers] AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</title>
@@ -322,11 +336,25 @@
       <description>Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophy</description>
     </item>
     <item>
+      <title>[HF Papers] Benchmarking Embodied Fluid Intelligence</title>
+      <link>https://huggingface.co/papers/2612.29393</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:dab6b7ac22d86c1a98c3</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of th</description>
+    </item>
+    <item>
       <title>[HF Papers] PhyState: From RGB to Physics-Grounded 4D Latent World Models</title>
       <link>https://huggingface.co/papers/2612.28870</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:dc265bc6af12d9fac1bf</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must bo</description>
+    </item>
+    <item>
+      <title>[HF Papers] Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis</title>
+      <link>https://huggingface.co/papers/2612.28290</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e05a619c1fab99a2d47e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the q</description>
     </item>
     <item>
       <title>[HF Papers] Geometric Decomposition of Reasoning Logic in Latent Spaces</title>
@@ -677,34 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:df2c6c50520774174370</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environ</description>
-    </item>
-    <item>
-      <title>[HF Papers] Apriel Agent Preview: Efficient Post-Training for Enterprise Agents</title>
-      <link>https://huggingface.co/papers/2612.25636</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:e8f2bc75225bcc006567</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal. We use AutoSynthData, an agentic task generation pipeline that creates verifiable problems targeting specific capability gap</description>
-    </item>
-    <item>
-      <title>[HF Papers] Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration</title>
-      <link>https://huggingface.co/papers/2612.07094</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:f55acf1239d3833b7319</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However, existing methods typically determine collaboration through response-level confidence or fixed escalation rules, overlooking step-level failures in reasoning trajectories and the need for adaptive interventions tailored to different failure patterns. To address these problems, we propose step-level R</description>
-    </item>
-    <item>
-      <title>[HF Papers] WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search</title>
-      <link>https://huggingface.co/papers/2612.26861</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:f94a2b569d2e14739fa4</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for federated search over the open web and to find them through SearchAction markup from schema.org, with which a website declares a URL template for its own search. To the best of our knowledge, we are the</description>
-    </item>
-    <item>
-      <title>[HF Papers] 360°-JEPA: Latent Prediction Is All You Need</title>
-      <link>https://huggingface.co/papers/2612.22573</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:097ef025bdd83b5ef25f</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher represe</description>
     </item>
   </channel>
 </rss>
