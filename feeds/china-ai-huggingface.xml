@@ -132,12 +132,5 @@
       <pubDate>Sun, 08 Nov 2026 15:35:23 +0000</pubDate>
       <description>MiniMaxAI 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
     </item>
-    <item>
-      <title>[HF MiniMaxAI] MiniMaxAI/MiniMax-H3-Image</title>
-      <link>https://huggingface.co/MiniMaxAI/MiniMax-H3-Image</link>
-      <guid isPermaLink="false">urn:ai-rss:HF MiniMaxAI:f841d7a6d6b4d1e37e28</guid>
-      <pubDate>Tue, 03 Nov 2026 06:34:36 +0000</pubDate>
-      <description>MiniMaxAI 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
-    </item>
   </channel>
 </rss>
