@@ -181,12 +181,5 @@
       <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
       <description>2026-08-26 GLM-5.3-Flash 原生多模态模型上线 👀 GLM-5.3-Flash 原生融入视觉能力，使模型能够主动观察界面、渲染与交互反馈并持续迭代改进，实现代码、浏览器与图形界面的协同闭环。 极致高效混合架构：采用线性注意力与稀疏注意力混合架构（总参 320B，激活 18B），计算量与 KV 缓存较 GLM-5.3 大幅降低。 超越 Coding 的专业工作伙伴：拓展至 Office 文档与金融研究工作流，自主拆解复杂目标、调用工具、检查优化输出。</description>
     </item>
-    <item>
-      <title>[DeepSeek] DeepSeek-V4-Flash-Vision-Exp 发布</title>
-      <link>https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4-flash-vision-exp-发布</link>
-      <guid isPermaLink="false">urn:ai-rss:DeepSeek:5fd10dee61be47c0569d</guid>
-      <pubDate>Fri, 21 Aug 2026 12:00:00 +0000</pubDate>
-      <description>今天，全新的多模态视觉理解模型 DeepSeek-V4-Flash-Vision-Exp 上线 DeepSeek API 平台，这是一个实验性质的模型，用户可以通过设置 model='deepseek-v4-flash-vision-exp' 访问该模型。</description>
-    </item>
   </channel>
 </rss>
