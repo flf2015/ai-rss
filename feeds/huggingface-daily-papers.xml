@@ -336,6 +336,13 @@
       <description>Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophy</description>
     </item>
     <item>
+      <title>[HF Papers] Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety</title>
+      <link>https://huggingface.co/papers/2612.23707</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:d94fcbb7d82052636b05</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share</description>
+    </item>
+    <item>
       <title>[HF Papers] Benchmarking Embodied Fluid Intelligence</title>
       <link>https://huggingface.co/papers/2612.29393</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:dab6b7ac22d86c1a98c3</guid>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:db90fcbd70f94376f0a5</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimized harnesses may not address. To study harness optimization in these settings, we introduce PerfRace, a benchmark for long-running performance optimization of software projects, and investigate wheth</description>
-    </item>
-    <item>
-      <title>[HF Papers] JevAgent: Bringing Decision Models into Agent Systems</title>
-      <link>https://huggingface.co/papers/2612.26255</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:df2c6c50520774174370</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environ</description>
     </item>
   </channel>
 </rss>
