@@ -5,7 +5,70 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>Hugging Face Daily Papers 每日收录的研究论文</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[HF Papers] LQ-Molecule: Modeling all-atom biomolecular dynamics</title>
+      <link>https://huggingface.co/papers/2612.11317</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:10cf9ca57ea83d959d21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Mo</description>
+    </item>
+    <item>
+      <title>[HF Papers] WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</title>
+      <link>https://huggingface.co/papers/2612.30215</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:156c05618efa0d82a71a</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration</description>
+    </item>
+    <item>
+      <title>[HF Papers] CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication</title>
+      <link>https://huggingface.co/papers/2612.19738</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:393e8a72a65a09967eb6</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and reliable support for planning and control. This motivates our question: How far are Coding Agents from</description>
+    </item>
+    <item>
+      <title>[HF Papers] PITA: Unified Multimodal Flow Modeling in Raw Pixel Space</title>
+      <link>https://huggingface.co/papers/2612.30448</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:867b3d44c76cbfdda50f</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or dec</description>
+    </item>
+    <item>
+      <title>[HF Papers] Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training</title>
+      <link>https://huggingface.co/papers/2612.29491</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:9387124f38c0aa27e94b</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.</description>
+    </item>
+    <item>
+      <title>[HF Papers] TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</title>
+      <link>https://huggingface.co/papers/2612.28863</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:a71901712b18523ab24a</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Modern software and terminal agents are post-trained and evaluated inside uniform "greenhouse" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-</description>
+    </item>
+    <item>
+      <title>[HF Papers] vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture</title>
+      <link>https://huggingface.co/papers/2612.20556</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:b8dfd519671ba762b88d</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as c</description>
+    </item>
+    <item>
+      <title>[HF Papers] Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents</title>
+      <link>https://huggingface.co/papers/2612.10994</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:d1ccd09a1b29e0bf404b</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to</description>
+    </item>
+    <item>
+      <title>[HF Papers] Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents</title>
+      <link>https://huggingface.co/papers/2612.22483</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:f0ef062ee0278868fb3a</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-MapX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud built online from RGB wrist-camera motion, without a depth sensor. Each point records its precision and recency; contradicted points are</description>
+    </item>
     <item>
       <title>[HF Papers] COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</title>
       <link>https://huggingface.co/papers/2612.27404</link>
@@ -642,69 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:c2db8bfa1058e43e682c</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight programming. Experiments on long-context benchmarks show that our fast weight memory allows fixed-window language models to recall evicted information across long horizons without test-time gradients, enabling efficient, cons</description>
-    </item>
-    <item>
-      <title>[HF Papers] Grounding Dexterous World Action Models in Physical Representations</title>
-      <link>https://huggingface.co/papers/2612.24998</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:c7447afed1298ed89a38</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. Our key in</description>
-    </item>
-    <item>
-      <title>[HF Papers] Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure</title>
-      <link>https://huggingface.co/papers/2612.26213</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:c82e620b60afa6fde50d</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only after they happen. World models let physical AI predict consequences of actions, in the real world (e.g.</description>
-    </item>
-    <item>
-      <title>[HF Papers] Evaluating AI Agents on Open-Ended Computer Architecture Design</title>
-      <link>https://huggingface.co/papers/2612.21142</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:c96e5c2f4e68a4f43b3e</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as the best known designs? Answering this question requires a benchmark, and building such a benchmark faces three challenges: published designs appear in the training data of LLMs, agents exploit loopholes in the evaluation, and each task take</description>
-    </item>
-    <item>
-      <title>[HF Papers] PMM: Physicalizing the Motion Manifold through Supervised Tracking</title>
-      <link>https://huggingface.co/papers/2612.26671</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:cae6cf8529396e3e8562</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Kinematic motion generators learn the motion manifold of captured data, yet their residual errors surface as motion that no body could perform. Physics-based tracking executes generated motion on a simulated body, but its policy is trained on captured motion or on the output of a fixed generator, so the body's response never reaches the generator that caused it. We present PMM, the first framework that trains a kinematic generator together with its tracking policy and returns this response to th</description>
-    </item>
-    <item>
-      <title>[HF Papers] Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space</title>
-      <link>https://huggingface.co/papers/2612.23913</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:d4654104431cbc0181e0</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightwe</description>
-    </item>
-    <item>
-      <title>[HF Papers] AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels</title>
-      <link>https://huggingface.co/papers/2612.26110</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:d4f585eaa865e8668389</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic, which often cause significant drift and altitude divergence in existing methods. To address these challenges, we propose AA-LIO, an axis-aware LIO system for dynamic and geometrically degenerate road tunnels. Built upon a bump-image-enhanced voxel map and its intensity extension, AA-LIO employs a lightweight online tunn</description>
-    </item>
-    <item>
-      <title>[HF Papers] Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction</title>
-      <link>https://huggingface.co/papers/2612.10899</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:d924de6cc47a37af2bc9</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Specialized 3D modules can help bridge this 2D-3D gap. However, existing methods often confine coding agents to limited stages of predefined 3D pipelines, severely limiting agents' capability. To address thes</description>
-    </item>
-    <item>
-      <title>[HF Papers] Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation</title>
-      <link>https://huggingface.co/papers/2612.26075</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:db69879de4c032dd0d1e</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-te</description>
-    </item>
-    <item>
-      <title>[HF Papers] BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization</title>
-      <link>https://huggingface.co/papers/2611.09218</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:db90fcbd70f94376f0a5</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimized harnesses may not address. To study harness optimization in these settings, we introduce PerfRace, a benchmark for long-running performance optimization of software projects, and investigate wheth</description>
     </item>
   </channel>
 </rss>
