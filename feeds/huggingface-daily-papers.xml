@@ -7,6 +7,13 @@
     <language>zh-cn</language>
     <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
+      <title>[HF Papers] Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves</title>
+      <link>https://huggingface.co/papers/2612.29654</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:035ee0a1494c9b6b51d6</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant Res_{3,3} in 12 generic multiplications (down from 15 via Bezo</description>
+    </item>
+    <item>
       <title>[HF Papers] TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection</title>
       <link>https://huggingface.co/papers/2612.27680</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:0a14b4134b0b81e3c90f</guid>
@@ -47,6 +54,20 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:1e6af7c1ae93674c9411</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step control. For the video branch, we find that action prediction depends on how much o</description>
+    </item>
+    <item>
+      <title>[HF Papers] Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets</title>
+      <link>https://huggingface.co/papers/2612.29781</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:30613e6447ca40fbae0c</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, r = +0.0081). L</description>
+    </item>
+    <item>
+      <title>[HF Papers] jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities</title>
+      <link>https://huggingface.co/papers/2612.31221</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:309782f8639f105901a8</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3). We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Whereas v5-omni trains only modality pro</description>
     </item>
     <item>
       <title>[HF Papers] CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication</title>
@@ -119,6 +140,13 @@
       <description>While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-</description>
     </item>
     <item>
+      <title>[HF Papers] GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors</title>
+      <link>https://huggingface.co/papers/2612.22925</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:93130a616b4a9bac5d2c</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective ar</description>
+    </item>
+    <item>
       <title>[HF Papers] Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training</title>
       <link>https://huggingface.co/papers/2612.29491</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:9387124f38c0aa27e94b</guid>
@@ -154,6 +182,13 @@
       <description>Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs' efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our exp</description>
     </item>
     <item>
+      <title>[HF Papers] Privacy-Preserving Video Understanding with Small Vision-Language Models</title>
+      <link>https://huggingface.co/papers/2612.08468</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:c91b3c945ca208538f08</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, location, and links across recordings. We propose a privacy-preserving framework in which a small on-device VLM encoder learns to produce privacy-protected video embeddings for a frozen cloud VLM decoder that answers approved action and objec</description>
+    </item>
+    <item>
       <title>[HF Papers] ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback</title>
       <link>https://huggingface.co/papers/2612.31059</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:cee3ac57686b06582fd3</guid>
@@ -187,6 +222,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:db1f0a4f68509d52880c</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its co</description>
+    </item>
+    <item>
+      <title>[HF Papers] RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking</title>
+      <link>https://huggingface.co/papers/2612.29448</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e1a3e36dc82c40b56c99</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the determ</description>
     </item>
     <item>
       <title>[HF Papers] Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging</title>
@@ -663,48 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:2a0c63024f2408f41323</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. On Russian claims, both a persona-prompted Gemma-4-31B base model and its low-rank adaptation (LoRA) refuted 59/60 myths but affirmed only 34/60 truths. A tagless checking instruction gave correct spoken stance on 120/120 Russian items for both, and on 119/120 and 120/120 English items for the base a</description>
-    </item>
-    <item>
-      <title>[HF Papers] SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization</title>
-      <link>https://huggingface.co/papers/2612.25719</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:35a53156a7e7d1aaf152</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observation for Ultrasound Targeting (SCOUT), which uses a fixed localizer to estimate an L4 reference point from tracked ultrasound images. Offline, we replay alternative next views from dense scans and label each by the sign</description>
-    </item>
-    <item>
-      <title>[HF Papers] Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation</title>
-      <link>https://huggingface.co/papers/2612.27215</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:42006cde5ffc44f6c23a</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for qualit</description>
-    </item>
-    <item>
-      <title>[HF Papers] Implicit Neural Tokenizers</title>
-      <link>https://huggingface.co/papers/2612.26601</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:51c43cd2a002a1ce0156</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss</description>
-    </item>
-    <item>
-      <title>[HF Papers] Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?</title>
-      <link>https://huggingface.co/papers/2612.26079</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:53a49ffefdd18947292b</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing vi</description>
-    </item>
-    <item>
-      <title>[HF Papers] Tensor Restriction and Next-Token Response in Power Law Graph Attention</title>
-      <link>https://huggingface.co/papers/2612.25854</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:58a91871ccf864e8f04f</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Power Law Graph Attention forms a query Gram matrix by contracting the token index. We use OpenAI's Euclidean and arithmetic tensor geometries to study how to recover X^T Y from the polarized Gram map for matrices with sge 2 rows and dge 3 columns. For regrouped N-fold tensor powers with Nge 1, the minimum size of an index shared only by the first input and the output is lceil(d^2/r)^Nrceil. Here r=d(d+1)/2 for ordinary polarization and one less after row centering. Real local linear maps and in</description>
-    </item>
-    <item>
-      <title>[HF Papers] Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases</title>
-      <link>https://huggingface.co/papers/2612.09835</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:5f37622ff156ad752402</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separat</description>
     </item>
   </channel>
 </rss>
