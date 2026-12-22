@@ -146,12 +146,5 @@
       <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
       <description>新增支持模型：新增支持 GLM-5.3-Flash 模型。</description>
     </item>
-    <item>
-      <title>[TokenHub] 新增支持 DeepSeek-V4-Flash 0731 正式版 、DeepSeek-V4-Pro 0813 正式版模型。</title>
-      <link>https://cloud.tencent.com/document/product/1823/130675</link>
-      <guid isPermaLink="false">urn:ai-rss:TokenHub:ac01713ab190c3584756</guid>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-      <description>新增支持模型：新增支持 DeepSeek-V4-Flash 0731 正式版 、DeepSeek-V4-Pro 0813 正式版模型。</description>
-    </item>
   </channel>
 </rss>
