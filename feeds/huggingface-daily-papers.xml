@@ -42,6 +42,13 @@
       <description>Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy O</description>
     </item>
     <item>
+      <title>[HF Papers] VoxWM: A Self-Evolving Voxel World Model</title>
+      <link>https://huggingface.co/papers/2612.37697</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:127a774bb67157e8b253</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addres</description>
+    </item>
+    <item>
       <title>[HF Papers] EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations</title>
       <link>https://huggingface.co/papers/2612.37754</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:1382a42428b92f7e2a8e</guid>
@@ -105,6 +112,13 @@
       <description>Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale,</description>
     </item>
     <item>
+      <title>[HF Papers] SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation</title>
+      <link>https://huggingface.co/papers/2612.18237</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:39e05b1312431d4f3339</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation,</description>
+    </item>
+    <item>
       <title>[HF Papers] Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels</title>
       <link>https://huggingface.co/papers/2612.36354</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:4aaaa98018c63f039ba3</guid>
@@ -117,6 +131,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:4b4c58cf6a4e60ef13bb</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates.</description>
+    </item>
+    <item>
+      <title>[HF Papers] ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels</title>
+      <link>https://huggingface.co/papers/2612.32866</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:527a9d2866ef025de056</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and app</description>
     </item>
     <item>
       <title>[HF Papers] WorkX: A Privacy-first and Cost-efficient AI Assistant</title>
@@ -159,6 +180,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:8fdeb12d4158d31ebf27</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantization obscures fine-grained item information. To address these limitations, we introduce multiple independently constructed SID views to capture different types of item relationships and dense representat</description>
+    </item>
+    <item>
+      <title>[HF Papers] WAMology: What Matters in World Action Modeling</title>
+      <link>https://huggingface.co/papers/2612.29375</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:918ad43e65e1cf6a81dd</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and Mol</description>
     </item>
     <item>
       <title>[HF Papers] ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies</title>
@@ -273,6 +301,13 @@
       <description>Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encodin</description>
     </item>
     <item>
+      <title>[HF Papers] Atlas: Persistent Spatial Memory for Map-Grounded World Generation</title>
+      <link>https://huggingface.co/papers/2612.35528</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:d86fbd36123a9c874503</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implici</description>
+    </item>
+    <item>
       <title>[HF Papers] When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space</title>
       <link>https://huggingface.co/papers/2612.35476</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:dd3c06a79c33a1fd37af</guid>
@@ -285,6 +320,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:ddde3444c9df0cbb6a5c</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level reconstruction. This leaves room for shortcuts such as RGB appearance or spatial proximity.</description>
+    </item>
+    <item>
+      <title>[HF Papers] A Gated MLP Is a Mixture of Rank-1 Experts</title>
+      <link>https://huggingface.co/papers/2612.23584</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e1722787c6a83c6d11eb</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs</description>
     </item>
     <item>
       <title>[HF Papers] VAgentX: Unifying Video Agent Capabilities and Evaluation</title>
@@ -306,6 +348,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:f5e46797d229af500bff</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, a</description>
+    </item>
+    <item>
+      <title>[HF Papers] Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics</title>
+      <link>https://huggingface.co/papers/2612.25545</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:f64cf887a6f19071fa07</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Language models have well-known scaling laws, popularized as "Chinchilla-optimal scaling": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters ad</description>
     </item>
     <item>
       <title>[HF Papers] When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation</title>
@@ -656,55 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:e34bd9adee8268596614</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <description>In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference. In Asset Preparation, a harness has VLM and image-model agents build and repair</description>
-    </item>
-    <item>
-      <title>[HF Papers] Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation</title>
-      <link>https://huggingface.co/papers/2612.19876</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:e9a5c6d014191fee022f</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Remote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured configuration. This timing mismatch is especially consequential in contact-rich dexterous manipulation, where fingertip support and friction can shift within tens of milliseconds, potentially causing an object to slip before the next action chunk arrives. We hypothesize that learning physical executio</description>
-    </item>
-    <item>
-      <title>[HF Papers] HistoDelta: Forecasting Serial Histology by Learning Only What Changes</title>
-      <link>https://huggingface.co/papers/2612.31846</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:ea6bf84f7e40f1fee47f</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts n</description>
-    </item>
-    <item>
-      <title>[HF Papers] Reframing GUI Grounding as Intent-Level Object Detection</title>
-      <link>https://huggingface.co/papers/2612.32063</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:f15cebaeea2788e391b7</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial detection perspective and find that existing object detectors propose GUI-element-like regions but rarely rank the intended one first, i.e., they lack high-level intent understanding. We therefore propo</description>
-    </item>
-    <item>
-      <title>[HF Papers] RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories</title>
-      <link>https://huggingface.co/papers/2612.34082</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:f72db557c9b0da9d78bc</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of</description>
-    </item>
-    <item>
-      <title>[HF Papers] Measuring progress in embodied AI for autonomous scientific experimentation</title>
-      <link>https://huggingface.co/papers/2612.35038</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:f769014e2e7e70182129</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical</description>
-    </item>
-    <item>
-      <title>[HF Papers] The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling</title>
-      <link>https://huggingface.co/papers/2612.32296</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:fba8f70a4a98494b17f0</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A growing share of AI-generated video is produced not by sampling pixels from a visual generative model, but by having a large language model (LLM) write code that a weight-free deterministic engine (e.g., Manim, Remotion, Blender) renders locally. We show that for this code-rendered paradigm, AI involvement leaves no generator trace in the distributed pixels, so governance anchored on the finished artifact (post-hoc detection, pixel watermarking, service-side implicit labels) is aimed at the wr</description>
-    </item>
-    <item>
-      <title>[HF Papers] Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves</title>
-      <link>https://huggingface.co/papers/2612.29654</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:035ee0a1494c9b6b51d6</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant Res_{3,3} in 12 generic multiplications (down from 15 via Bezo</description>
     </item>
   </channel>
 </rss>
