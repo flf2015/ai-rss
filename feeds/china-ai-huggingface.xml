@@ -5,7 +5,14 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>七个官方组织新建的模型仓库；仅按 createdAt 收录</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:40:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:27:47 +0000</lastBuildDate>
+    <item>
+      <title>[HF tencent] tencent/Hy4.1-flash</title>
+      <link>https://huggingface.co/tencent/Hy4.1-flash</link>
+      <guid isPermaLink="false">urn:ai-rss:HF tencent:c25d7c5d499037655a7c</guid>
+      <pubDate>Tue, 22 Dec 2026 12:27:47 +0000</pubDate>
+      <description>tencent 官方组织新建模型仓库。仅按 createdAt 收录，不把模型卡修改当作新发布。</description>
+    </item>
     <item>
       <title>[HF deepseek-ai] deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
       <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
