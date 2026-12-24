@@ -28,6 +28,13 @@
       <description>Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer</description>
     </item>
     <item>
+      <title>[HF Papers] Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training</title>
+      <link>https://huggingface.co/papers/2612.38888</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:0af8a11be1650fe3b0db</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the</description>
+    </item>
+    <item>
       <title>[HF Papers] See2Work: Benchmarking Working Agents in Realistic Visual Workspaces</title>
       <link>https://huggingface.co/papers/2612.39200</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:0b554c1db636dc697f4f</guid>
@@ -89,6 +96,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:2f38ba6475af5b3bb6b7</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <description>Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, e</description>
+    </item>
+    <item>
+      <title>[HF Papers] Meta-Learning Adaptations for Pretrained Language Models</title>
+      <link>https://huggingface.co/papers/2612.23287</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:3d2b10ef4b9d1bbe40a0</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval</description>
     </item>
     <item>
       <title>[HF Papers] ALBUM: Asset Localization By Unified Matching</title>
@@ -175,6 +189,13 @@
       <description>Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and</description>
     </item>
     <item>
+      <title>[HF Papers] Neural Cellular Automata for Combinatorial Optimization</title>
+      <link>https://huggingface.co/papers/2612.37874</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:760f79d0d9eb26343e01</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods a</description>
+    </item>
+    <item>
       <title>[HF Papers] ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS</title>
       <link>https://huggingface.co/papers/2612.38455</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:7e24d7de7ad6516811cc</guid>
@@ -203,6 +224,13 @@
       <description>Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v</description>
     </item>
     <item>
+      <title>[HF Papers] B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems</title>
+      <link>https://huggingface.co/papers/2612.36801</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:b58dcd66e513276117b1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Part</description>
+    </item>
+    <item>
       <title>[HF Papers] Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes</title>
       <link>https://huggingface.co/papers/2612.29884</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:b9a2924a3d6029078b3d</guid>
@@ -217,11 +245,25 @@
       <description>Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack</description>
     </item>
     <item>
+      <title>[HF Papers] OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild</title>
+      <link>https://huggingface.co/papers/2612.35372</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:cd9be9d303d8c48e4df2</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretr</description>
+    </item>
+    <item>
       <title>[HF Papers] EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works</title>
       <link>https://huggingface.co/papers/2612.34004</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:ce0463609406f7568131</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <description>Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work</description>
+    </item>
+    <item>
+      <title>[HF Papers] What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026</title>
+      <link>https://huggingface.co/papers/2612.28568</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e1ac587448fdd87842e1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answe</description>
     </item>
     <item>
       <title>[HF Papers] Roll-JEPA: Compressing the World Without Losing Control</title>
@@ -663,48 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:2303e668f4d55014630e</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <description>We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-s</description>
-    </item>
-    <item>
-      <title>[HF Papers] MiaodaBench: Benchmarking End-to-End Application Construction</title>
-      <link>https://huggingface.co/papers/2612.32326</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:2543eff31d1a8693b876</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web a</description>
-    </item>
-    <item>
-      <title>[HF Papers] SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation</title>
-      <link>https://huggingface.co/papers/2612.29342</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:27ab18798987b942f427</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-ma</description>
-    </item>
-    <item>
-      <title>[HF Papers] ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation</title>
-      <link>https://huggingface.co/papers/2612.32148</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:3d42b0c9f152584a55f0</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthetic training data for retrieval-augmented generation (RAG) is usually accepted once the passage it was written from answers the generated question, and nothing checks whether that passage's neighbors in the corpus answer it just as well. When they do, the retriever is pushed to separate passages that are equally relevant, and the generator can learn to answer from plausibility instead of evidence, a failure that surfaces only once it meets the near misses a real retriever returns. We intro</description>
-    </item>
-    <item>
-      <title>[HF Papers] DragAV: Motion-Controllable Joint Audio-Video Generation</title>
-      <link>https://huggingface.co/papers/2612.34078</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:3edd0bc7c132b1d79abc</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored corresponde</description>
-    </item>
-    <item>
-      <title>[HF Papers] The Cost of Sounding Different: Accent Bias in Audio Language Models</title>
-      <link>https://huggingface.co/papers/2612.35377</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:522b2115d7d1efb7ac3d</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that natively process audio, similar robustness and fairness issues arise for speech variation. In our work, we examine how accent variation in English inputs affects audio LMs' assessments</description>
-    </item>
-    <item>
-      <title>[HF Papers] Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators</title>
-      <link>https://huggingface.co/papers/2612.32684</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:57180b988880200f6ec4</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver</description>
     </item>
   </channel>
 </rss>

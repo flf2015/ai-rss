@@ -174,12 +174,5 @@
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
       <description>新增支持模型：新增支持 Hy4 preview 模型。</description>
     </item>
-    <item>
-      <title>[Qwen] Qwen3.8-Flash-Next：全新架构，迈向极致性价比</title>
-      <link>https://qwen.ai/blog?id=qwen3.8-flash-next</link>
-      <guid isPermaLink="false">urn:ai-rss:Qwen:b90ce025dc5cb9815d0d</guid>
-      <pubDate>Wed, 26 Aug 2026 12:30:00 +0000</pubDate>
-      <description>我们此次发布 Qwen3.8-Flash-Next 的开源权重，这是一个开源权重的多模态 MoE 模型，同时作为 Qwen4 所用模型结构的先导预览。它承担的角色与 Qwen3-Next 对 Qwen3.5 的角色一致：当时引入的 Gated DeltaNet + Gated Attention 混合结构，此后被用于 Qwen3.5、Qwen3.6、Qwen3.7 与 Qwen3.8 系列。我们这次提前释出结构上的改动，以便在其上构建 Qwen4 完整模型家族之前，先让社区对其进行检验。</description>
-    </item>
   </channel>
 </rss>
