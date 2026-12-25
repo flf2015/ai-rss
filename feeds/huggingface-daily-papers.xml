@@ -28,6 +28,13 @@
       <description>Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interact</description>
     </item>
     <item>
+      <title>[HF Papers] Language Models as Observers of Their Own Bias</title>
+      <link>https://huggingface.co/papers/2612.34280</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:07ea3d2f219b1ae9bf22</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to</description>
+    </item>
+    <item>
       <title>[HF Papers] Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate</title>
       <link>https://huggingface.co/papers/2612.39353</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:0941f2ad79ca10040169</guid>
@@ -119,6 +126,13 @@
       <description>High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-fram</description>
     </item>
     <item>
+      <title>[HF Papers] Adaptive Gradient Descent Breaks the Silver Rate</title>
+      <link>https://huggingface.co/papers/2612.38130</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:5a958a9b821c8e9b231a</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle</description>
+    </item>
+    <item>
       <title>[HF Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</title>
       <link>https://huggingface.co/papers/2612.31967</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:5b02d2306b01a72251c7</guid>
@@ -161,6 +175,13 @@
       <description>We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models</description>
     </item>
     <item>
+      <title>[HF Papers] RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+      <link>https://huggingface.co/papers/2612.41450</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:7563b91f031b60daff63</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests</description>
+    </item>
+    <item>
       <title>[HF Papers] State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</title>
       <link>https://huggingface.co/papers/2612.40097</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:81ea9f444d59e4c76041</guid>
@@ -173,6 +194,20 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:8392ddf13ca2f0a91b3d</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <description>Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each tes</description>
+    </item>
+    <item>
+      <title>[HF Papers] Knowledge Distillation as Conditional Generation</title>
+      <link>https://huggingface.co/papers/2507.14503</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:8a698e416ea1b114c272</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible fra</description>
+    </item>
+    <item>
+      <title>[HF Papers] Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices</title>
+      <link>https://huggingface.co/papers/2612.34295</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:986e36b7602cbdd73f9d</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privi</description>
     </item>
     <item>
       <title>[HF Papers] Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites</title>
@@ -670,41 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:39e05b1312431d4f3339</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation,</description>
-    </item>
-    <item>
-      <title>[HF Papers] med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement</title>
-      <link>https://huggingface.co/papers/2612.35112</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:3e27d5704b2b9e72e3c3</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills</description>
-    </item>
-    <item>
-      <title>[HF Papers] One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates</title>
-      <link>https://huggingface.co/papers/2612.30987</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:4a3c12a2734bee190eff</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low-dimensional interface for a stricter setting: one calibration on a closed target, followed by reuse of the same multimod</description>
-    </item>
-    <item>
-      <title>[HF Papers] Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels</title>
-      <link>https://huggingface.co/papers/2612.36354</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:4aaaa98018c63f039ba3</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment. Across seven benchmarks spanning chatbot preferences, summarization and machine translation, we find that six judges agree more with one another than with humans. However, this gap cannot distinguish noisy human ratings from shared judge bias. We adapt Spearman's correction for attenuation, used before to compare two groups of human raters, into the S</description>
-    </item>
-    <item>
-      <title>[HF Papers] Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</title>
-      <link>https://huggingface.co/papers/2612.35514</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:4b4c58cf6a4e60ef13bb</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates.</description>
-    </item>
-    <item>
-      <title>[HF Papers] ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels</title>
-      <link>https://huggingface.co/papers/2612.32866</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:527a9d2866ef025de056</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and app</description>
     </item>
   </channel>
 </rss>

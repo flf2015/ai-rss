@@ -5,7 +5,14 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>Qwen、Kimi、MiniMax、智谱、DeepSeek、腾讯 HY 的官方发布与重要变更</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[DeepSeek] Search API 支持图片搜索</title>
+      <link>https://api-docs.deepseek.com/zh-cn/updates/#search-api-支持图片搜索</link>
+      <guid isPermaLink="false">urn:ai-rss:DeepSeek:68c37ef8f24aa58cf663</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。使用方式见 网页搜索指南 。</description>
+    </item>
     <item>
       <title>[Kimi] Kimi K3.2 Flash</title>
       <link>https://www.kimi.com/en/blog/kimi-k3-2-flash</link>
