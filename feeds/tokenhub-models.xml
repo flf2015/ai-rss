@@ -132,12 +132,5 @@
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
       <description>新增支持模型：新增支持 DeepSeek-V4.1-Flash 原厂直供 模型。</description>
     </item>
-    <item>
-      <title>[TokenHub] 新增支持 Hy4 preview 模型。</title>
-      <link>https://cloud.tencent.com/document/product/1823/130675</link>
-      <guid isPermaLink="false">urn:ai-rss:TokenHub:b5e025f04ddc33a26026</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <description>新增支持模型：新增支持 Hy4 preview 模型。</description>
-    </item>
   </channel>
 </rss>
