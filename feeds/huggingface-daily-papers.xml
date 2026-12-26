@@ -154,6 +154,13 @@
       <description>We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compact set of geometric anchors, R^2 assigns canonical coordinates to sampled points from both views, including points outside the overlapping regions. Correspondences are then derived naturally from the predicted canonical</description>
     </item>
     <item>
+      <title>[HF Papers] PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models</title>
+      <link>https://huggingface.co/papers/2612.41052</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:682b92eb3595d2c859f4</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT</description>
+    </item>
+    <item>
       <title>[HF Papers] WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?</title>
       <link>https://huggingface.co/papers/2612.40532</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:69cc701d344d23cdf573</guid>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:38f8140233300b71bbce</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale,</description>
-    </item>
-    <item>
-      <title>[HF Papers] SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation</title>
-      <link>https://huggingface.co/papers/2612.18237</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:39e05b1312431d4f3339</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation,</description>
     </item>
   </channel>
 </rss>
