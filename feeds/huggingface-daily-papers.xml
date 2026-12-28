@@ -7,11 +7,25 @@
     <language>zh-cn</language>
     <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
+      <title>[HF Papers] Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS</title>
+      <link>https://huggingface.co/papers/2612.40160</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:051223144fd623b38a4b</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in region</description>
+    </item>
+    <item>
       <title>[HF Papers] Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback</title>
       <link>https://huggingface.co/papers/2612.40783</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:13e42d2c5d3dd9a30355</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description>Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from</description>
+    </item>
+    <item>
+      <title>[HF Papers] MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages</title>
+      <link>https://huggingface.co/papers/2612.27322</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:2298cbeedc7629fd9687</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. Mi</description>
     </item>
     <item>
       <title>[HF Papers] HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction</title>
@@ -84,6 +98,13 @@
       <description>Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backb</description>
     </item>
     <item>
+      <title>[HF Papers] SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos</title>
+      <link>https://huggingface.co/papers/2612.40950</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:a47c7af119b825a79a2c</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring thi</description>
+    </item>
+    <item>
       <title>[HF Papers] One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</title>
       <link>https://huggingface.co/papers/2612.41456</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:acc5b7baac2a7193766c</guid>
@@ -98,6 +119,13 @@
       <description>Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised</description>
     </item>
     <item>
+      <title>[HF Papers] BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</title>
+      <link>https://huggingface.co/papers/2612.40707</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:bd4c819d00e9608b3d25</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reus</description>
+    </item>
+    <item>
       <title>[HF Papers] TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models</title>
       <link>https://huggingface.co/papers/2612.35525</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:c1a5fde21e98beea8693</guid>
@@ -105,11 +133,25 @@
       <description>Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) p</description>
     </item>
     <item>
+      <title>[HF Papers] AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills</title>
+      <link>https://huggingface.co/papers/2612.38166</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:d17da27ca5d8e4e11695</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs</description>
+    </item>
+    <item>
       <title>[HF Papers] Motion World Models for Robot Control</title>
       <link>https://huggingface.co/papers/2612.41448</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:ec3cc55b9fb636f98233</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description>We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geome</description>
+    </item>
+    <item>
+      <title>[HF Papers] Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences</title>
+      <link>https://huggingface.co/papers/2612.32646</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:f2439d86657b4714b55a</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memor</description>
     </item>
     <item>
       <title>[HF Papers] SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency</title>
@@ -663,48 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:cd9be9d303d8c48e4df2</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <description>Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretr</description>
-    </item>
-    <item>
-      <title>[HF Papers] EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works</title>
-      <link>https://huggingface.co/papers/2612.34004</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:ce0463609406f7568131</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work</description>
-    </item>
-    <item>
-      <title>[HF Papers] What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026</title>
-      <link>https://huggingface.co/papers/2612.28568</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:e1ac587448fdd87842e1</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answe</description>
-    </item>
-    <item>
-      <title>[HF Papers] Roll-JEPA: Compressing the World Without Losing Control</title>
-      <link>https://huggingface.co/papers/2612.37438</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:f1dada262199e6268cb6</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counterac</description>
-    </item>
-    <item>
-      <title>[HF Papers] Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning</title>
-      <link>https://huggingface.co/papers/2612.32469</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:f4fae1ce77e5b44304cc</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated pre</description>
-    </item>
-    <item>
-      <title>[HF Papers] Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</title>
-      <link>https://huggingface.co/papers/2612.37536</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:f510bc2cd08c189c2766</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our</description>
-    </item>
-    <item>
-      <title>[HF Papers] Scene-to-Scene Translation in 3D with Video Generative Priors</title>
-      <link>https://huggingface.co/papers/2612.36757</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:096e24738568020df680</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unified framework that pairs an image editor for editing sparse anchor views with a shared video generative prior for multi-view propagation. Our key insight is that fitting edited anchors to a decolorized Gaussian scene casts multi-view propagation as geometry-conditioned video completion, enabling us t</description>
     </item>
   </channel>
 </rss>
