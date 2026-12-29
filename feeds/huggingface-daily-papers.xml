@@ -238,6 +238,13 @@
       <description>Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M divers</description>
     </item>
     <item>
+      <title>[HF Papers] Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models</title>
+      <link>https://huggingface.co/papers/2612.45073</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:f1f03469f44b00e38e90</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chi</description>
+    </item>
+    <item>
       <title>[HF Papers] Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS</title>
       <link>https://huggingface.co/papers/2612.40160</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:051223144fd623b38a4b</guid>
@@ -698,13 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:07383480500e80d996ad</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <description>Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer</description>
-    </item>
-    <item>
-      <title>[HF Papers] Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training</title>
-      <link>https://huggingface.co/papers/2612.38888</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:0af8a11be1650fe3b0db</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the</description>
     </item>
   </channel>
 </rss>
