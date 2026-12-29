@@ -5,7 +5,49 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>Hugging Face Daily Papers 每日收录的研究论文</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[HF Papers] TerraWeld: Persistent 3D Worlds from Imperfect Generated Views</title>
+      <link>https://huggingface.co/papers/2612.42213</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:2286a67d3b0f8c0bdccc</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraA</description>
+    </item>
+    <item>
+      <title>[HF Papers] Improving Generalist Policies via Contrastive Flow at Test-Time</title>
+      <link>https://huggingface.co/papers/2612.27445</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:3974291eb9fe7da43fac</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary</description>
+    </item>
+    <item>
+      <title>[HF Papers] Code2World2Action: Code-Guided World Action Models</title>
+      <link>https://huggingface.co/papers/2612.42338</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:5e649eb4c46713e2d7d8</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Co</description>
+    </item>
+    <item>
+      <title>[HF Papers] Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents</title>
+      <link>https://huggingface.co/papers/2612.41890</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:6c67daf12e1cb807c383</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization,</description>
+    </item>
+    <item>
+      <title>[HF Papers] Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers</title>
+      <link>https://huggingface.co/papers/2612.38874</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:7a574a86ab54ff188080</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an</description>
+    </item>
+    <item>
+      <title>[HF Papers] Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance</title>
+      <link>https://huggingface.co/papers/2612.42483</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:916519813ea1e3a55e0a</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checki</description>
+    </item>
     <item>
       <title>[HF Papers] Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS</title>
       <link>https://huggingface.co/papers/2612.40160</link>
@@ -347,7 +389,7 @@
       <link>https://huggingface.co/papers/2612.41291</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:8392ddf13ca2f0a91b3d</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each tes</description>
+      <description>Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. We track w</description>
     </item>
     <item>
       <title>[HF Papers] Knowledge Distillation as Conditional Generation</title>
@@ -663,48 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:7fbeb21718c15b01f05f</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <description>World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally low-dimensional even when states are high-dimensional, and that the dominant response subspaces rot</description>
-    </item>
-    <item>
-      <title>[HF Papers] Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling</title>
-      <link>https://huggingface.co/papers/2612.38896</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:935fd8c15775f15f80bc</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietary, involve real users, or be too expensive to run again. Environment-free learning, which improves an agent from these trajectories alone, is therefore an important problem. A natural approach is to relabel the trajectories: at every step, a teacher shows what</description>
-    </item>
-    <item>
-      <title>[HF Papers] WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
-      <link>https://huggingface.co/papers/2612.39766</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:b1213788e562a3c85245</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v</description>
-    </item>
-    <item>
-      <title>[HF Papers] B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems</title>
-      <link>https://huggingface.co/papers/2612.36801</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:b58dcd66e513276117b1</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Part</description>
-    </item>
-    <item>
-      <title>[HF Papers] Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes</title>
-      <link>https://huggingface.co/papers/2612.29884</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:b9a2924a3d6029078b3d</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This re</description>
-    </item>
-    <item>
-      <title>[HF Papers] Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</title>
-      <link>https://huggingface.co/papers/2612.32044</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:c9aa24b57cb7a303693b</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack</description>
-    </item>
-    <item>
-      <title>[HF Papers] OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild</title>
-      <link>https://huggingface.co/papers/2612.35372</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:cd9be9d303d8c48e4df2</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretr</description>
     </item>
   </channel>
 </rss>
