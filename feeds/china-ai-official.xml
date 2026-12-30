@@ -5,7 +5,14 @@
     <link>https://github.com/flf2015/ai-rss</link>
     <description>Qwen、Kimi、MiniMax、智谱、DeepSeek、腾讯 HY 的官方发布与重要变更</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>[Qwen] Qwen-Image-3.5 正式发布：生编一体，百轮如初</title>
+      <link>https://qwen.ai/blog?id=qwen-image-3.5</link>
+      <guid isPermaLink="false">urn:ai-rss:Qwen:05f16bb220d1b8e67ec3</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <description>今天，阿里巴巴 ATH 正式发布 Qwen-Image-3.5，新一代图像生成与编辑一体模型。 一盘象棋，从上海的弄堂一路下到千军万马的战场。写在纸上的地址逐字变长，孩子的衣着不断变化，一枚棋子又把我们带进另一个世界。先来看这支短片。 Qwen-Image-3.5 支持文生图、图生图和多轮连续编辑。相比上一代，模型生成图像更快，对指令的理解更准确，也更善于保留画面中不需要改动的部分。从电商和品牌广告到影视分镜、社</description>
+    </item>
     <item>
       <title>[DeepSeek] Search API 支持图片搜索</title>
       <link>https://api-docs.deepseek.com/zh-cn/updates/#search-api-支持图片搜索</link>
