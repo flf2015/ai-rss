@@ -28,6 +28,13 @@
       <description>Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synt</description>
     </item>
     <item>
+      <title>[HF Papers] MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps</title>
+      <link>https://huggingface.co/papers/2612.45578</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:19b7ebe8a90c95768d43</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap m</description>
+    </item>
+    <item>
       <title>[HF Papers] HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors</title>
       <link>https://huggingface.co/papers/2612.45443</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:2448a54c93bdf6cdc4a6</guid>
@@ -210,6 +217,13 @@
       <description>Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose</description>
     </item>
     <item>
+      <title>[HF Papers] DesignX: Coding and Generation for Recommendation-Based Visual Design</title>
+      <link>https://huggingface.co/papers/2612.43775</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:d75aa29600ecdf84363b</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale tem</description>
+    </item>
+    <item>
       <title>[HF Papers] SLALOM: Streaming Localization And Long-term Object Mapping from Video</title>
       <link>https://huggingface.co/papers/2612.42257</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:d8ce165af7a06f6e138c</guid>
@@ -229,6 +243,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:e4b42e1c4fb3fe0d4dae</guid>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <description>Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360^circ ERP videos in such domains, whereas calibrated perspective multi-view videos are abundant. We introduce PwP, a two-stage framework for 360^circ video generation that adapts to a target domain without complete target-domain panoramas. Stage I learns a panoramic prior from curated general-domain</description>
+    </item>
+    <item>
+      <title>[HF Papers] Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging</title>
+      <link>https://huggingface.co/papers/2612.45362</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:eac181f3e6e4eabb3847</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations</description>
     </item>
     <item>
       <title>[HF Papers] LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers</title>
@@ -684,27 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:1ffc9796ad4f3bb7b17c</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <description>Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent</description>
-    </item>
-    <item>
-      <title>[HF Papers] Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems</title>
-      <link>https://huggingface.co/papers/2612.37946</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:26308f8dc1515132dcb3</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC brea</description>
-    </item>
-    <item>
-      <title>[HF Papers] What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast</title>
-      <link>https://huggingface.co/papers/2612.40749</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:2bcb1c280e6f840c5733</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncov</description>
-    </item>
-    <item>
-      <title>[HF Papers] PixRenderer: VAE-Free Streaming Generative Reference Rendering</title>
-      <link>https://huggingface.co/papers/2612.41443</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:2c88c58b8620bb891e21</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to g</description>
     </item>
   </channel>
 </rss>
