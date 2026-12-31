@@ -42,6 +42,13 @@
       <description>A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulato</description>
     </item>
     <item>
+      <title>[HF Papers] ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?</title>
+      <link>https://huggingface.co/papers/2612.47693</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:2048b8ead1b76da3bf2e</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image</description>
+    </item>
+    <item>
       <title>[HF Papers] From Pixels to Sounds -- Towards Native Omni-Modal Understanding</title>
       <link>https://huggingface.co/papers/2612.46057</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:21ce90c6d42ab202d1a0</guid>
@@ -54,6 +61,13 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:290ccfcc23c2ff4aee41</guid>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <description>Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often enter or leave partway through a shot, and users need interactive control over the cast as the video unfolds over a long horizon. We therefore extend R2V to Streaming Reference-to-Video (SR2V), which keeps the horizon open and lets references be added or removed as generation proceeds, and identify</description>
+    </item>
+    <item>
+      <title>[HF Papers] Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions</title>
+      <link>https://huggingface.co/papers/2612.49042</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:2a5a2fd97bd3d375593a</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first opt</description>
     </item>
     <item>
       <title>[HF Papers] VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout</title>
@@ -691,20 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:5c2ba3d0c6496e5bde03</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <description>When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory,</description>
-    </item>
-    <item>
-      <title>[HF Papers] Code2World2Action: Code-Guided World Action Models</title>
-      <link>https://huggingface.co/papers/2612.42338</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:5e649eb4c46713e2d7d8</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Co</description>
-    </item>
-    <item>
-      <title>[HF Papers] Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation</title>
-      <link>https://huggingface.co/papers/2612.45387</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:682f1ce381c8d9e27d9e</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together,</description>
     </item>
   </channel>
 </rss>
