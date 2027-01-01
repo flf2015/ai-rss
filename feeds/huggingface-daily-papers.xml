@@ -14,11 +14,32 @@
       <description>We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal unde</description>
     </item>
     <item>
+      <title>[HF Papers] It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers</title>
+      <link>https://huggingface.co/papers/2612.51119</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:0f946c03ce5b886cd6c0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask re</description>
+    </item>
+    <item>
+      <title>[HF Papers] PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning</title>
+      <link>https://huggingface.co/papers/2612.49350</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:18ccbc4720b406c76fe2</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-</description>
+    </item>
+    <item>
       <title>[HF Papers] webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</title>
       <link>https://huggingface.co/papers/2612.44359</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:2c2142c9644e71cfa649</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <description>Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for s</description>
+    </item>
+    <item>
+      <title>[HF Papers] ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks</title>
+      <link>https://huggingface.co/papers/2612.51060</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:2c83a62086dbfc8308d0</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM</description>
     </item>
     <item>
       <title>[HF Papers] Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies</title>
@@ -35,11 +56,46 @@
       <description>Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill</description>
     </item>
     <item>
+      <title>[HF Papers] Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning</title>
+      <link>https://huggingface.co/papers/2609.37656</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:9beff4674ad373643bbe</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed m</description>
+    </item>
+    <item>
+      <title>[HF Papers] Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter</title>
+      <link>https://huggingface.co/papers/2612.49429</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:b504b2b9aefacfbc7da1</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the s</description>
+    </item>
+    <item>
       <title>[HF Papers] Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation</title>
       <link>https://huggingface.co/papers/2612.49296</link>
       <guid isPermaLink="false">urn:ai-rss:HF Papers:b7d0adedbaecfa696a53</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <description>Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanent</description>
+    </item>
+    <item>
+      <title>[HF Papers] CausalMix: Benchmarking Hybrid Causal Discovery with Language Models</title>
+      <link>https://huggingface.co/papers/2612.47348</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:d092dfd85cc7ff6a5715</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each s</description>
+    </item>
+    <item>
+      <title>[HF Papers] HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models</title>
+      <link>https://huggingface.co/papers/2612.47860</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e029aa3763386d6ef516</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding h</description>
+    </item>
+    <item>
+      <title>[HF Papers] The Return of Classical Operators: Medical Image Segmentation in the LLM Era</title>
+      <link>https://huggingface.co/papers/2612.50249</link>
+      <guid isPermaLink="false">urn:ai-rss:HF Papers:e34e39cac91c8cd7d99b</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now e</description>
     </item>
     <item>
       <title>[HF Papers] In Search of Lost Consistency in Dataset Distillation</title>
@@ -649,62 +705,6 @@
       <guid isPermaLink="false">urn:ai-rss:HF Papers:d3c98da5e23dd51e65d1</guid>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <description>Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose</description>
-    </item>
-    <item>
-      <title>[HF Papers] DesignX: Coding and Generation for Recommendation-Based Visual Design</title>
-      <link>https://huggingface.co/papers/2612.43775</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:d75aa29600ecdf84363b</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale tem</description>
-    </item>
-    <item>
-      <title>[HF Papers] SLALOM: Streaming Localization And Long-term Object Mapping from Video</title>
-      <link>https://huggingface.co/papers/2612.42257</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:d8ce165af7a06f6e138c</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects. We present SLALOM, a streaming RGB-only system for joint camera localization and persistent, metric-scale object mapping. At its core is a jointly trained multi-view transformer that predicts camera poses, amodal 3D cuboids, and semantic embeddings from short video windows. Local detections are integrated into a persistent object map</description>
-    </item>
-    <item>
-      <title>[HF Papers] Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation</title>
-      <link>https://huggingface.co/papers/2612.46308</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:dc620f7fa5d12eb189ed</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages.</description>
-    </item>
-    <item>
-      <title>[HF Papers] PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation</title>
-      <link>https://huggingface.co/papers/2612.46997</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:e4b42e1c4fb3fe0d4dae</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360^circ ERP videos in such domains, whereas calibrated perspective multi-view videos are abundant. We introduce PwP, a two-stage framework for 360^circ video generation that adapts to a target domain without complete target-domain panoramas. Stage I learns a panoramic prior from curated general-domain</description>
-    </item>
-    <item>
-      <title>[HF Papers] Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging</title>
-      <link>https://huggingface.co/papers/2612.45362</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:eac181f3e6e4eabb3847</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations</description>
-    </item>
-    <item>
-      <title>[HF Papers] LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers</title>
-      <link>https://huggingface.co/papers/2612.46746</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:eeb46c25a037d60afae6</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distrib</description>
-    </item>
-    <item>
-      <title>[HF Papers] PixelWorld: Physically Consistent Video Generation with Pixel Programming</title>
-      <link>https://huggingface.co/papers/2612.47147</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:fbb0de0de2ca9fc31e80</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we int</description>
-    </item>
-    <item>
-      <title>[HF Papers] Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference</title>
-      <link>https://huggingface.co/papers/2612.45136</link>
-      <guid isPermaLink="false">urn:ai-rss:HF Papers:0b6fef543d46094869c4</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limi</description>
     </item>
   </channel>
 </rss>
